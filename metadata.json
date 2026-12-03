@@ -1,0 +1,6 @@
+{
+  "name": "Sofía · Fiesta en Vivo",
+  "description": "Plataforma interactiva de cumpleaños con acceso por código QR, juegos grupales en vivo, ruleta de retos, trivia, galería dinámica y votación de fotos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
