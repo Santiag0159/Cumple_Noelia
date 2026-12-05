@@ -1,17 +1,19 @@
 import fs from 'fs';
 import path from 'path';
 import pg from 'pg';
-import { createInitialPartyState } from '../data/partySeed.ts';
-import type { PartyState } from '../types/party.ts';
+import { createInitialPartyState, migratePartyState } from '../data/partySeed.ts';
+import type { GenderKey, PartyState, PrivateMessage } from '../types/party.ts';
 
 const { Pool } = pg;
 
 const DATA_DIR = path.resolve(process.cwd(), 'data');
 const STATE_FILE = path.join(DATA_DIR, 'party-state.json');
 const ADMIN_AUTH_FILE = path.join(DATA_DIR, 'admin-auth.json');
+const PRIVATE_MESSAGES_FILE = path.join(DATA_DIR, 'private-messages.json');
 
 const STATE_KEY = 'party_state';
 const ADMIN_KEY = 'admin_auth';
+const PRIVATE_MESSAGES_KEY = 'private_messages';
 
 export interface StoredAdminCredential {
   salt: string;
@@ -31,14 +33,21 @@ let dbConnected = false;
 let pendingState: PartyState | null = null;
 let writingState = false;
 
-function normalizeLoadedState(parsed: PartyState): PartyState {
-  // Reset transient real-time timers safely on boot
-  parsed.wheel.isSpinning = false;
-  if (parsed.reactionDuel.phase === 'WAITING') {
-    parsed.reactionDuel.phase = 'IDLE';
-    parsed.reactionDuel.goAt = null;
+function normalizeLoadedState(raw: Partial<PartyState>): PartyState {
+  const migrated = migratePartyState(raw);
+  const genders: GenderKey[] = ['hombre', 'mujer'];
+  for (const g of genders) {
+    if (migrated.genderQuizzes[g].phase === 'QUESTION') {
+      migrated.genderQuizzes[g].phase = 'LOBBY';
+      migrated.genderQuizzes[g].questionStartedAt = null;
+      migrated.genderQuizzes[g].selections = {};
+      migrated.genderQuizzes[g].skippedBy = [];
+    }
   }
-  return parsed;
+  if (migrated.preguntadosDuel.phase === 'SPINNING') {
+    migrated.preguntadosDuel.phase = 'IDLE';
+  }
+  return migrated;
 }
 
 function getPoolSslConfig(connectionString: string): false | { rejectUnauthorized: boolean } {
@@ -138,6 +147,31 @@ function saveAdminToFile(record: StoredAdminCredential): void {
   fs.renameSync(tmpFile, ADMIN_AUTH_FILE);
 }
 
+function loadPrivateMessagesFromFile(): PrivateMessage[] {
+  try {
+    if (fs.existsSync(PRIVATE_MESSAGES_FILE)) {
+      const parsed = JSON.parse(fs.readFileSync(PRIVATE_MESSAGES_FILE, 'utf-8')) as PrivateMessage[];
+      if (Array.isArray(parsed)) {
+        return parsed;
+      }
+    }
+  } catch {
+    // Ignore malformed file
+  }
+  return [];
+}
+
+function savePrivateMessagesToFile(messages: PrivateMessage[]): void {
+  try {
+    fs.mkdirSync(DATA_DIR, { recursive: true });
+    const tmpFile = `${PRIVATE_MESSAGES_FILE}.tmp`;
+    fs.writeFileSync(tmpFile, JSON.stringify(messages, null, 2), 'utf-8');
+    fs.renameSync(tmpFile, PRIVATE_MESSAGES_FILE);
+  } catch (err) {
+    console.error('Failed to persist private messages file:', err);
+  }
+}
+
 async function upsertKv(pgPool: pg.Pool, key: string, value: unknown): Promise<void> {
   await pgPool.query(
     `
@@ -180,6 +214,7 @@ async function flushStateQueue(): Promise<void> {
 export async function initPartyStore(): Promise<{
   state: PartyState;
   adminCredential: StoredAdminCredential | null;
+  privateMessages: PrivateMessage[];
 }> {
   const databaseUrl = (process.env.DATABASE_URL || '').trim();
   if (databaseUrl) {
@@ -202,7 +237,10 @@ export async function initPartyStore(): Promise<{
         ? existingAdmin
         : null;
 
-    return { state: initialState, adminCredential };
+    const existingPriv = await readKv<PrivateMessage[]>(pool, PRIVATE_MESSAGES_KEY);
+    const privateMessages = Array.isArray(existingPriv) ? existingPriv : [];
+
+    return { state: initialState, adminCredential, privateMessages };
   }
 
   usePostgres = false;
@@ -210,6 +248,7 @@ export async function initPartyStore(): Promise<{
   return {
     state: loadStateFromFile(),
     adminCredential: loadAdminFromFile(),
+    privateMessages: loadPrivateMessagesFromFile(),
   };
 }
 
@@ -229,6 +268,14 @@ export async function persistAdminCredential(record: StoredAdminCredential): Pro
     return;
   }
   saveAdminToFile(record);
+}
+
+export async function persistPrivateMessages(messages: PrivateMessage[]): Promise<void> {
+  if (usePostgres && pool) {
+    await upsertKv(pool, PRIVATE_MESSAGES_KEY, messages);
+    return;
+  }
+  savePrivateMessagesToFile(messages);
 }
 
 export function getStorageStatus(): StorageStatus {

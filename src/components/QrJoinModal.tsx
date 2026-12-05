@@ -18,8 +18,8 @@ import {
   UserPlus,
   X,
 } from 'lucide-react';
-import type { AdminStatus, AvatarPaletteKey, Guest, PartyConfig } from '../types/party.ts';
-import { type ThemePreference, validateGuestName } from '../utils/partyLogic.ts';
+import type { AdminStatus, AvatarPaletteKey, GenderKey, Guest, PartyConfig } from '../types/party.ts';
+import { GENDER_OPTIONS, type ThemePreference, validateGuestName } from '../utils/partyLogic.ts';
 
 interface QrJoinModalProps {
   open: boolean;
@@ -32,7 +32,7 @@ interface QrJoinModalProps {
   onChangeTheme: (pref: ThemePreference) => void;
   onJoin: (payload: {
     name: string;
-    relation: string;
+    gender: GenderKey;
     avatarColor: AvatarPaletteKey;
     funFact?: string;
   }) => Promise<unknown>;
@@ -63,15 +63,6 @@ const AVATAR_OPTIONS: Array<{ key: AvatarPaletteKey; label: string; bg: string }
   { key: 'slate', label: 'Grafito', bg: 'bg-zinc-700' },
 ];
 
-const RELATION_PRESETS = [
-  'Amiga de la uni',
-  'Familia',
-  'Trabajo',
-  'Amistad de infancia',
-  'Novio / Anfitrión',
-  'Invitado especial',
-];
-
 export const QrJoinModal: React.FC<QrJoinModalProps> = ({
   open,
   onClose,
@@ -95,7 +86,7 @@ export const QrJoinModal: React.FC<QrJoinModalProps> = ({
 
   // Guest form state
   const [name, setName] = useState(currentGuest?.name || '');
-  const [relation, setRelation] = useState(currentGuest?.relation || 'Amiga de la uni');
+  const [gender, setGender] = useState<GenderKey>(currentGuest?.gender || 'hombre');
   const [avatarColor, setAvatarColor] = useState<AvatarPaletteKey>(
     currentGuest?.avatarColor || 'rose',
   );
@@ -127,7 +118,7 @@ export const QrJoinModal: React.FC<QrJoinModalProps> = ({
   useEffect(() => {
     if (currentGuest) {
       setName(currentGuest.name);
-      setRelation(currentGuest.relation);
+      setGender(currentGuest.gender || 'hombre');
       setAvatarColor(currentGuest.avatarColor);
       setFunFact(currentGuest.funFact);
     }
@@ -184,7 +175,7 @@ export const QrJoinModal: React.FC<QrJoinModalProps> = ({
     setFormError(null);
     setSubmitting(true);
     try {
-      await onJoin({ name: name.trim(), relation, avatarColor, funFact: funFact.trim() });
+      await onJoin({ name: name.trim(), gender, avatarColor, funFact: funFact.trim() });
       onClose();
     } catch (err) {
       setFormError(err instanceof Error ? err.message : 'No pudimos registrarte.');
@@ -356,24 +347,37 @@ export const QrJoinModal: React.FC<QrJoinModalProps> = ({
             </div>
 
             <div>
-              <label
-                htmlFor="guest-relation"
-                className="block text-sm font-medium text-zinc-800 dark:text-zinc-200"
+              <span className="block text-sm font-medium text-zinc-800 dark:text-zinc-200">
+                Elige un género
+              </span>
+              <div
+                role="radiogroup"
+                aria-label="Elige un género"
+                className="mt-1.5 grid grid-cols-2 gap-2.5"
               >
-                ¿Cómo conoces a {config.honoreeName}?
-              </label>
-              <select
-                id="guest-relation"
-                value={relation}
-                onChange={(e) => setRelation(e.target.value)}
-                className="mt-1.5 w-full rounded-xl border border-stone-300 dark:border-zinc-700 bg-white dark:bg-zinc-950 px-4 py-3 text-base text-zinc-900 dark:text-zinc-100 focus:border-rose-600 focus:outline-none"
-              >
-                {RELATION_PRESETS.map((rel) => (
-                  <option key={rel} value={rel}>
-                    {rel}
-                  </option>
-                ))}
-              </select>
+                {GENDER_OPTIONS.map((opt) => {
+                  const selected = gender === opt.key;
+                  return (
+                    <button
+                      key={opt.key}
+                      type="button"
+                      role="radio"
+                      aria-checked={selected}
+                      onClick={() => setGender(opt.key)}
+                      className={`flex min-h-[46px] items-center justify-center rounded-xl border-2 px-3 py-2.5 text-sm font-semibold transition-colors ${
+                        selected
+                          ? 'border-rose-600 bg-rose-50 dark:bg-rose-950/40 text-rose-900 dark:text-rose-200'
+                          : 'border-stone-200 dark:border-zinc-700 bg-white dark:bg-zinc-950 text-zinc-700 dark:text-zinc-300 hover:border-zinc-400 dark:hover:border-zinc-500'
+                      }`}
+                    >
+                      {opt.label}
+                    </button>
+                  );
+                })}
+              </div>
+              <p className="mt-1.5 text-xs text-zinc-500 dark:text-zinc-400">
+                Competirás en tiempo real contra otros invitados de tu mismo género en el Quiz de 10s.
+              </p>
             </div>
 
             <div>
@@ -604,7 +608,7 @@ export const QrJoinModal: React.FC<QrJoinModalProps> = ({
 
                 <form onSubmit={handleHostSubmit} className="space-y-4">
                   <p className="text-sm text-zinc-600 dark:text-zinc-400">
-                    Personaliza el nombre y mensaje que verán los invitados al entrar desde su celular. Además, ya puedes editar los bancos de Trivia, Ruleta y Misiones.
+                    Personaliza el nombre y mensaje que verán los invitados al entrar desde su celular. Además, ya puedes editar los bancos de Quiz, Animales, Duelo y Misiones.
                   </p>
                   <div>
                     <label

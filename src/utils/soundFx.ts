@@ -66,3 +66,16 @@ export function playWheelSpinFx() {
 export function playAlertGo() {
   playTone(880, 0.18, 'triangle', 0.11, 0);
 }
+
+export function playFanfare() {
+  playTone(523.25, 0.12, 'triangle', 0.1, 0);
+  playTone(659.25, 0.12, 'triangle', 0.1, 0.08);
+  playTone(783.99, 0.14, 'triangle', 0.11, 0.16);
+  playTone(1046.5, 0.28, 'triangle', 0.12, 0.24);
+}
+
+export function playWrongTone() {
+  playTone(240, 0.14, 'sawtooth', 0.06, 0);
+  playTone(185, 0.22, 'sawtooth', 0.06, 0.11);
+}
+

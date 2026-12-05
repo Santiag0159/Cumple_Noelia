@@ -1,11 +1,12 @@
 import React from 'react';
-import { Crown, Medal, Trophy } from 'lucide-react';
+import { Coins, Crown, Medal, Trophy } from 'lucide-react';
 import type { AvatarPaletteKey, Guest } from '../types/party.ts';
 import { rankGuests } from '../utils/partyLogic.ts';
 
 interface LeaderboardPanelProps {
   guests: Guest[];
   currentGuestId: string | null;
+  onGoToTimba: () => void;
 }
 
 const AVATAR_BG_MAP: Record<AvatarPaletteKey, string> = {
@@ -26,6 +27,7 @@ const AVATAR_BG_MAP: Record<AvatarPaletteKey, string> = {
 export const LeaderboardPanel: React.FC<LeaderboardPanelProps> = ({
   guests,
   currentGuestId,
+  onGoToTimba,
 }) => {
   const ranked = rankGuests(guests);
   const podium = ranked.slice(0, 3);
@@ -38,16 +40,26 @@ export const LeaderboardPanel: React.FC<LeaderboardPanelProps> = ({
             Ranking Global en Vivo
           </h2>
           <p className="mt-2 max-w-2xl text-sm text-zinc-600 dark:text-zinc-400 sm:text-base">
-            Todos los puntos de Trivia, Ruleta de Retos, Misiones Sociales y Fotos se suman al instante.
+            Todos los puntos de Quiz por Género, Animales, Duelo, Timba y Fotos se suman al instante.
           </p>
         </div>
-        <span className="text-sm font-medium text-zinc-600 dark:text-zinc-400 tabular-nums">
-          {ranked.length} {ranked.length === 1 ? 'jugador activo' : 'jugadores activos'}
-        </span>
+        <div className="flex flex-wrap items-center gap-3">
+          <span className="text-sm font-medium text-zinc-600 dark:text-zinc-400 tabular-nums">
+            {ranked.length} {ranked.length === 1 ? 'jugador activo' : 'jugadores activos'}
+          </span>
+          <button
+            type="button"
+            onClick={onGoToTimba}
+            className="inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-amber-500 px-4 py-2 text-xs sm:text-sm font-bold text-zinc-950 hover:bg-amber-400 transition-colors whitespace-nowrap"
+          >
+            <Coins className="h-4 w-4 shrink-0" aria-hidden="true" />
+            <span>Ir a la Timba →</span>
+          </button>
+        </div>
       </div>
 
       {ranked.length === 0 ? (
-        <div className="rounded-2xl border border-stone-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-10 text-center space-y-2">
+        <div className="rounded-2xl border border-stone-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-10 text-center space-y-3">
           <Trophy className="mx-auto h-9 w-9 text-amber-500" />
           <p className="font-display text-xl font-semibold text-zinc-900 dark:text-zinc-100">
             El marcador está en cero
@@ -55,6 +67,16 @@ export const LeaderboardPanel: React.FC<LeaderboardPanelProps> = ({
           <p className="mx-auto max-w-md text-sm text-zinc-600 dark:text-zinc-400">
             Cuando los invitados escaneen el código QR e ingresen su nombre, sus puntajes aparecerán aquí en tiempo real.
           </p>
+          <div className="pt-1">
+            <button
+              type="button"
+              onClick={onGoToTimba}
+              className="inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-rose-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-rose-700"
+            >
+              <Coins className="h-4 w-4 shrink-0" />
+              <span>Entrar a Timba (Caballos y Ruleta)</span>
+            </button>
+          </div>
         </div>
       ) : (
         <>

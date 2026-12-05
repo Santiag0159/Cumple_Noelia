@@ -66,25 +66,25 @@ export const WishesWall: React.FC<WishesWallProps> = ({
   const actorId = guestId || 'guest-local';
 
   return (
-    <div className="space-y-8">
-      <div className="flex flex-wrap items-end justify-between gap-4 border-b border-stone-200 dark:border-zinc-800 pb-5">
+    <div className="space-y-5 sm:space-y-8">
+      <div className="flex flex-wrap items-end justify-between gap-3 border-b border-stone-200 dark:border-zinc-800 pb-4 sm:pb-5">
         <div>
-          <h2 className="font-display text-3xl font-semibold text-zinc-900 dark:text-zinc-100 sm:text-4xl">
+          <h2 className="font-display text-2xl font-semibold text-zinc-900 dark:text-zinc-100 sm:text-4xl">
             Mensajes para {honoreeName}
           </h2>
-          <p className="mt-2 max-w-2xl text-base text-zinc-600 dark:text-zinc-400">
+          <p className="mt-1.5 max-w-2xl text-sm text-zinc-600 dark:text-zinc-400 sm:text-base">
             Deja una dedicatoria personalizada, un recuerdo especial o un deseo de cumpleaños para que {honoreeName} lo guarde para siempre.
           </p>
         </div>
-        <span className="text-sm text-zinc-600 dark:text-zinc-400 tabular-nums">
+        <span className="text-xs sm:text-sm text-zinc-600 dark:text-zinc-400 tabular-nums">
           {wishes.length} felicitaciones publicadas
         </span>
       </div>
 
-      <div className="grid gap-8 lg:grid-cols-12 items-start">
+      <div className="grid gap-5 sm:gap-8 lg:grid-cols-12 items-start">
         <form
           onSubmit={handleSubmit}
-          className="lg:col-span-5 rounded-2xl border border-stone-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-6 space-y-4"
+          className="lg:col-span-5 rounded-2xl border border-stone-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-4 sm:p-6 space-y-3.5 sm:space-y-4"
         >
           <div className="flex items-center justify-between">
             <h3 className="text-lg font-semibold text-zinc-900 dark:text-zinc-100">
@@ -126,7 +126,7 @@ export const WishesWall: React.FC<WishesWallProps> = ({
                   type="text"
                   value={relation}
                   onChange={(e) => setRelation(e.target.value)}
-                  placeholder="Amigo, familia..."
+                  placeholder="Amigo/a, Familia, Invitado..."
                   maxLength={32}
                   className="mt-1 w-full rounded-xl border border-stone-300 dark:border-zinc-700 bg-white dark:bg-zinc-950 px-3.5 py-2.5 text-sm text-zinc-900 dark:text-zinc-100 placeholder:text-zinc-400 dark:placeholder:text-zinc-500"
                 />
@@ -171,9 +171,9 @@ export const WishesWall: React.FC<WishesWallProps> = ({
           </button>
         </form>
 
-        <div className="lg:col-span-7 grid gap-4 sm:grid-cols-2">
+        <div className="lg:col-span-7 grid gap-3.5 sm:gap-4 sm:grid-cols-2">
           {wishes.length === 0 ? (
-            <div className="sm:col-span-2 rounded-2xl border border-stone-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-10 text-center">
+            <div className="sm:col-span-2 rounded-2xl border border-stone-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-7 sm:p-10 text-center">
               <MessageSquareHeart className="mx-auto h-8 w-8 text-zinc-400 dark:text-zinc-500" />
               <p className="mt-2 text-base font-medium text-zinc-800 dark:text-zinc-200">
                 Sé la primera persona en felicitar a {honoreeName}
@@ -185,7 +185,7 @@ export const WishesWall: React.FC<WishesWallProps> = ({
               return (
                 <article
                   key={wish.id}
-                  className="flex flex-col justify-between rounded-2xl border border-stone-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-5 gap-4"
+                  className="flex flex-col justify-between rounded-2xl border border-stone-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-4 sm:p-5 gap-3 sm:gap-4"
                 >
                   <div className="space-y-2.5">
                     <div className="flex flex-wrap items-center gap-1.5 text-xs text-zinc-500 dark:text-zinc-400">
@@ -214,7 +214,7 @@ export const WishesWall: React.FC<WishesWallProps> = ({
                       }}
                       aria-label={`Dar corazón a mensaje de ${wish.authorName}`}
                       aria-pressed={hearted}
-                      className={`flex min-h-[36px] items-center gap-1.5 rounded-lg px-2.5 py-1 text-xs font-semibold transition-colors ${
+                      className={`flex min-h-[42px] items-center gap-1.5 rounded-lg px-3 py-1 text-xs font-semibold transition-colors ${
                         hearted
                           ? 'bg-rose-50 dark:bg-rose-950/60 text-rose-700 dark:text-rose-400'
                           : 'text-zinc-600 dark:text-zinc-400 hover:bg-stone-100 dark:hover:bg-zinc-800'

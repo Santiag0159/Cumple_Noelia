@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
+@custom-variant short-landscape (@media (orientation: landscape) and (max-height: 540px));
 
 @theme {
   --font-display: "Fraunces", Georgia, serif;
@@ -8,6 +9,11 @@
 }
 
 @layer base {
+  html, body {
+    overflow-x: clip;
+    overscroll-behavior-y: contain;
+  }
+
   html {
     font-family: var(--font-sans);
     background-color: #FAF8F5;

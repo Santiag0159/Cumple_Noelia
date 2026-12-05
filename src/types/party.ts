@@ -12,6 +12,8 @@ export type AvatarPaletteKey =
   | 'fuchsia'
   | 'slate';
 
+export type GenderKey = 'hombre' | 'mujer';
+
 export interface AdminStatus {
   mode: 'env' | 'claim' | 'claimed';
   isAdmin: boolean;
@@ -27,6 +29,7 @@ export interface ScoreBreakdown {
 export interface Guest {
   id: string;
   name: string;
+  gender: GenderKey;
   relation: string;
   avatarColor: AvatarPaletteKey;
   funFact: string;
@@ -38,6 +41,7 @@ export interface Guest {
 
 export interface TriviaQuestion {
   id: string;
+  targetGender: GenderKey;
   category: string;
   question: string;
   options: [string, string, string, string];
@@ -45,42 +49,89 @@ export interface TriviaQuestion {
   points: number;
 }
 
-export interface TriviaAnswerRecord {
+export interface GenderQuizStopResult {
   guestId: string;
+  guestName: string;
   optionIndex: number;
-  answeredAt: number;
   isCorrect: boolean;
-  pointsEarned: number;
+  pointsDelta: number;
+  stoppedAt: number;
 }
 
-export type TriviaPhase = 'LOBBY' | 'QUESTION' | 'REVEAL' | 'FINISHED';
+export type GenderQuizPhase = 'LOBBY' | 'QUESTION' | 'STOP_REVEAL' | 'FINISHED';
 
-export interface TriviaState {
-  phase: TriviaPhase;
+export interface GenderQuizRoomState {
+  gender: GenderKey;
+  phase: GenderQuizPhase;
   currentQuestionIndex: number;
   questionStartedAt: number | null;
   durationSec: number;
-  answers: Record<string, TriviaAnswerRecord>;
+  selections: Record<string, number>;
+  skippedBy: string[];
+  stoppedBy: GenderQuizStopResult | null;
   questionIds: string[];
 }
 
-export interface WheelChallenge {
+export interface AnimalCard {
   id: string;
-  title: string;
-  category: string;
-  prompt: string;
-  points: number;
-  color: string;
+  name: string;
+  emoji: string;
+  hint: string;
 }
 
-export interface WheelSpinState {
-  isSpinning: boolean;
-  selectedChallengeId: string | null;
-  targetRotation: number;
+export type AnimalGameMode = 'forehead' | 'reverse';
+export type AnimalRoundPhase = 'IDLE' | 'PLAYING' | 'WON' | 'LOST' | 'OUT_OF_QUESTIONS';
+
+export interface AnimalGameState {
+  mode: AnimalGameMode;
+  phase: AnimalRoundPhase;
   activeGuestId: string | null;
   activeGuestName: string | null;
-  completedBy: string[];
-  lastUpdatedAt: number;
+  currentAnimalId: string | null;
+  questionsUsed: number;
+  maxQuestions: number;
+  lastAnswerYesNo: 'yes' | 'no' | null;
+  pointsEarned: number;
+  roundId: number;
+}
+
+export type DuelCategoryKey =
+  | 'Canciones'
+  | 'Historia'
+  | 'Cultura General'
+  | 'Cine y Series'
+  | 'Ciencia'
+  | 'Deportes';
+
+export interface DuelQuestion {
+  id: string;
+  category: DuelCategoryKey;
+  question: string;
+  options: [string, string, string, string];
+  correctIndex: number;
+  points: number;
+}
+
+export type PreguntadosDuelPhase = 'IDLE' | 'SPINNING' | 'LIVE' | 'ROUND_WON' | 'MATCH_OVER';
+
+export interface PreguntadosDuelState {
+  phase: PreguntadosDuelPhase;
+  roundId: number;
+  matchNumber: number;
+  questionNumber: number;
+  totalQuestions: number;
+  usedQuestionIds: string[];
+  matchScores: Record<string, number>;
+  currentQuestionId: string | null;
+  startedAt: number | null;
+  wrongAttempts: Record<string, number>;
+  winner: {
+    guestId: string;
+    guestName: string;
+    reactionMs: number;
+    pointsEarned: number;
+    optionIndex: number;
+  } | null;
 }
 
 export interface IcebreakerMission {
@@ -100,22 +151,6 @@ export interface IcebreakerCompletion {
   createdAt: number;
 }
 
-export type DuelPhase = 'IDLE' | 'WAITING' | 'GO' | 'RESULTS';
-
-export interface DuelWinner {
-  guestId: string;
-  guestName: string;
-  reactionMs: number;
-  pointsEarned: number;
-}
-
-export interface ReactionDuelState {
-  phase: DuelPhase;
-  goAt: number | null;
-  roundId: number;
-  winners: DuelWinner[];
-}
-
 export interface WishMessage {
   id: string;
   authorId: string;
@@ -124,6 +159,13 @@ export interface WishMessage {
   message: string;
   hearts: number;
   heartedBy: string[];
+  createdAt: number;
+}
+
+export interface PrivateMessage {
+  id: string;
+  senderName: string;
+  message: string;
   createdAt: number;
 }
 
@@ -145,18 +187,61 @@ export interface PartyConfig {
   roomCode: string;
 }
 
+export type HorseRacePhase = 'LOBBY' | 'RACING' | 'FINISHED';
+
+export interface HorseRaceEntry {
+  guestId: string;
+  guestName: string;
+  horseName: string;
+  lane: number;
+  avatarColor: AvatarPaletteKey;
+  taps: number;
+  progressPct: number;
+  finishedAt: number | null;
+}
+
+export interface HorseRaceState {
+  phase: HorseRacePhase;
+  raceId: number;
+  targetTaps: number;
+  startedAt: number | null;
+  entries: HorseRaceEntry[];
+  winner: {
+    guestId: string;
+    guestName: string;
+    horseName: string;
+    durationMs: number;
+    pointsEarned: number;
+  } | null;
+}
+
+export interface RouletteSpinRecord {
+  id: string;
+  guestId: string;
+  guestName: string;
+  chosenNumbers: number[];
+  winningNumber: number;
+  bet: number;
+  won: boolean;
+  pointsDelta: number;
+  createdAt: number;
+}
+
 export interface PartyState {
   config: PartyConfig;
   guests: Guest[];
   questions: TriviaQuestion[];
-  trivia: TriviaState;
-  wheelChallenges: WheelChallenge[];
-  wheel: WheelSpinState;
+  genderQuizzes: Record<GenderKey, GenderQuizRoomState>;
+  animalCards: AnimalCard[];
+  animalGame: AnimalGameState;
+  duelQuestions: DuelQuestion[];
+  preguntadosDuel: PreguntadosDuelState;
   icebreakerMissions: IcebreakerMission[];
   icebreakerCompletions: IcebreakerCompletion[];
-  reactionDuel: ReactionDuelState;
   wishes: WishMessage[];
   photos: PartyPhoto[];
+  horseRace: HorseRaceState;
+  rouletteHistory: RouletteSpinRecord[];
 }
 
 export type WsServerEvent =

@@ -1,0 +1,3731 @@
+{
+  "config": {
+    "honoreeName": "Noelia",
+    "partyTitle": "Cumpleaños de Noelia",
+    "welcomeNote": "Escanea el QR, elige tu género para el quiz de 10s, juega Adivina el Animal en la frente y compite en el Duelo Flash de 15 preguntas.",
+    "roomCode": "NOE26"
+  },
+  "guests": [
+    {
+      "id": "g-1796309741328-4j3v",
+      "name": "Santiago",
+      "gender": "hombre",
+      "relation": "Hombre",
+      "avatarColor": "rose",
+      "funFact": "",
+      "score": 0,
+      "scoreBreakdown": {
+        "trivia": 0,
+        "challenges": 0,
+        "icebreakers": 0,
+        "photos": 0
+      },
+      "joinedAt": 1796451411354,
+      "online": true
+    },
+    {
+      "id": "g-1796452154423-bwit",
+      "name": "Admin Noelia",
+      "gender": "mujer",
+      "relation": "Mujer",
+      "avatarColor": "rose",
+      "funFact": "",
+      "score": 480,
+      "scoreBreakdown": {
+        "trivia": 0,
+        "challenges": 480,
+        "icebreakers": 0,
+        "photos": 0
+      },
+      "joinedAt": 1796452154423,
+      "online": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "qh-1",
+      "targetGender": "hombre",
+      "category": "Maquillaje",
+      "question": "¿Para qué se aplica principalmente el \"primer\" o prebase en el rostro?",
+      "options": [
+        "Para desmaquillar antes de dormir",
+        "Para oscurecer las cejas",
+        "Para dar brillo a los labios",
+        "Para preparar la piel y prolongar la duración del maquillaje"
+      ],
+      "correctIndex": 3,
+      "points": 120
+    },
+    {
+      "id": "qh-2",
+      "targetGender": "hombre",
+      "category": "Skincare",
+      "question": "¿Cuál es la función principal del agua micelar en una rutina facial?",
+      "options": [
+        "Broncear el rostro sin sol",
+        "Fijar la sombra de ojos",
+        "Limpiar suavemente y retirar maquillaje e impurezas",
+        "Exfoliar con ácidos fuertes"
+      ],
+      "correctIndex": 2,
+      "points": 120
+    },
+    {
+      "id": "qh-3",
+      "targetGender": "hombre",
+      "category": "Uñas",
+      "question": "¿Qué se utiliza para secar y sellar el esmaltado semipermanente en las uñas?",
+      "options": [
+        "Una lámpara UV o LED",
+        "Secador de pelo con aire frío",
+        "Aceite de almendras",
+        "Alcohol etílico al 70%"
+      ],
+      "correctIndex": 0,
+      "points": 120
+    },
+    {
+      "id": "qh-4",
+      "targetGender": "hombre",
+      "category": "Cabello",
+      "question": "¿En qué consiste la técnica de peluquería llamada \"balayage\"?",
+      "options": [
+        "Rapar la nuca con diseño geométrico",
+        "Crear reflejos degradados de raíz a puntas con aspecto natural",
+        "Teñir únicamente las cejas",
+        "Alisar el cabello con vapor frío"
+      ],
+      "correctIndex": 1,
+      "points": 120
+    },
+    {
+      "id": "qh-5",
+      "targetGender": "hombre",
+      "category": "Moda",
+      "question": "¿Qué nombre recibe el zapato femenino clásico con taco aguja fino, puntera cerrada y escote?",
+      "options": [
+        "Stiletto",
+        "Balerina",
+        "Mocasín",
+        "Zueco"
+      ],
+      "correctIndex": 0,
+      "points": 120
+    },
+    {
+      "id": "qh-6",
+      "targetGender": "hombre",
+      "category": "Maquillaje",
+      "question": "¿Para qué sirve el \"arqueador\" o rizador de pestañas?",
+      "options": [
+        "Para perfilar los labios",
+        "Para depilar el entrecejo",
+        "Para aplicar rubor en las mejillas",
+        "Para curvar hacia arriba las pestañas antes de la máscara"
+      ],
+      "correctIndex": 3,
+      "points": 120
+    },
+    {
+      "id": "qh-7",
+      "targetGender": "hombre",
+      "category": "Skincare",
+      "question": "¿Cuál de estos ingredientes es famoso en sérums y cremas por hidratar y retener agua en la piel?",
+      "options": [
+        "Peróxido de hidrógeno",
+        "Ácido hialurónico",
+        "Talco mineral",
+        "Acetona pura"
+      ],
+      "correctIndex": 1,
+      "points": 120
+    },
+    {
+      "id": "qh-8",
+      "targetGender": "hombre",
+      "category": "Accesorios",
+      "question": "¿Qué joya se coloca rodeando el cartílago de la oreja sin necesitar siempre perforación?",
+      "options": [
+        "Aro criollo",
+        "Tobillera",
+        "Ear cuff",
+        "Choker"
+      ],
+      "correctIndex": 2,
+      "points": 120
+    },
+    {
+      "id": "qh-9",
+      "targetGender": "hombre",
+      "category": "Cabello",
+      "question": "¿Qué producto capilar absorbe la oleosidad de la raíz sin necesidad de mojar el pelo?",
+      "options": [
+        "Agua termal",
+        "Bruma corporal",
+        "Sérum de puntas",
+        "Champú en seco"
+      ],
+      "correctIndex": 3,
+      "points": 120
+    },
+    {
+      "id": "qh-10",
+      "targetGender": "hombre",
+      "category": "Cultura Pop",
+      "question": "¿Cómo se llama mundialmente la comunidad de fans de Taylor Swift?",
+      "options": [
+        "Little Monsters",
+        "Directioners",
+        "Swifties",
+        "Beliebers"
+      ],
+      "correctIndex": 2,
+      "points": 120
+    },
+    {
+      "id": "qm-1",
+      "targetGender": "mujer",
+      "category": "Fútbol",
+      "question": "¿Cuándo se cobra \"posición adelantada\" (offside) al partir un pase hacia un atacante?",
+      "options": [
+        "Cuando un defensor despeja de cabeza",
+        "Cuando el atacante está más cerca del arco rival que el balón y el penúltimo defensor rival",
+        "Cuando el arquero sale de su área con la pelota",
+        "Cuando la pelota sale por la línea lateral"
+      ],
+      "correctIndex": 1,
+      "points": 120
+    },
+    {
+      "id": "qm-2",
+      "targetGender": "mujer",
+      "category": "Motores",
+      "question": "¿Qué pieza del motor a nafta produce la chispa eléctrica que enciende la mezcla?",
+      "options": [
+        "El radiador",
+        "El embrague",
+        "El alternador",
+        "La bujía"
+      ],
+      "correctIndex": 3,
+      "points": 120
+    },
+    {
+      "id": "qm-3",
+      "targetGender": "mujer",
+      "category": "Herramientas",
+      "question": "¿Cómo se llama la llave metálica en forma de \"L\" con punta hexagonal usada para armar muebles y bicicletas?",
+      "options": [
+        "Llave inglesa",
+        "Pinza pico de loro",
+        "Llave Allen",
+        "Formón"
+      ],
+      "correctIndex": 2,
+      "points": 120
+    },
+    {
+      "id": "qm-4",
+      "targetGender": "mujer",
+      "category": "Barbería",
+      "question": "¿Qué significa pedir un corte estilo \"fade\" o degradado en la barbería?",
+      "options": [
+        "Una transición gradual desde muy corto o rapado abajo hacia más largo arriba",
+        "Dejar patillas anchas hasta el mentón",
+        "Dejar todo el cabello parejo con tijera",
+        "Teñir solo las puntas"
+      ],
+      "correctIndex": 0,
+      "points": 120
+    },
+    {
+      "id": "qm-5",
+      "targetGender": "mujer",
+      "category": "Asado",
+      "question": "¿De qué parte de la vaca proviene el clásico corte parrillero llamado \"entraña\"?",
+      "options": [
+        "De la pata trasera",
+        "Del cuello",
+        "Del diafragma",
+        "De la cola"
+      ],
+      "correctIndex": 2,
+      "points": 120
+    },
+    {
+      "id": "qm-6",
+      "targetGender": "mujer",
+      "category": "Cerveza",
+      "question": "¿Qué significan las siglas \"IPA\" en una carta de cervezas artesanales?",
+      "options": [
+        "International Pilsen Ale",
+        "India Pale Ale",
+        "Italian Pure Amber",
+        "Imperial Porter Aged"
+      ],
+      "correctIndex": 1,
+      "points": 120
+    },
+    {
+      "id": "qm-7",
+      "targetGender": "mujer",
+      "category": "Gaming",
+      "question": "¿Cómo se llama el modo más jugado de EA Sports FC / FIFA donde armas tu plantilla con cartas y sobres?",
+      "options": [
+        "Modo Historia",
+        "Modo Carrera",
+        "Battle Royale",
+        "Ultimate Team"
+      ],
+      "correctIndex": 3,
+      "points": 120
+    },
+    {
+      "id": "qm-8",
+      "targetGender": "mujer",
+      "category": "Fútbol",
+      "question": "¿Qué copa continental disputan los mejores clubes de Sudamérica organizada por CONMEBOL?",
+      "options": [
+        "Copa Libertadores",
+        "Copa del Rey",
+        "Copa América de Selecciones",
+        "UEFA Champions League"
+      ],
+      "correctIndex": 0,
+      "points": 120
+    },
+    {
+      "id": "qm-9",
+      "targetGender": "mujer",
+      "category": "Mecánica",
+      "question": "¿Para qué sirve principalmente el \"crique\" o gato hidráulico en el baúl del auto?",
+      "options": [
+        "Para levantar el vehículo y cambiar una rueda",
+        "Para cargar la batería descargada",
+        "Para purgar el radiador",
+        "Para medir la presión de aire"
+      ],
+      "correctIndex": 0,
+      "points": 120
+    },
+    {
+      "id": "qm-10",
+      "targetGender": "mujer",
+      "category": "Fórmula 1",
+      "question": "¿Qué obliga el reglamento de Fórmula 1 a hacer al menos una vez durante una carrera seca estándar?",
+      "options": [
+        "Dar 3 vueltas por el pit lane",
+        "Cambiar el alerón delantero",
+        "Detenerse en boxes para usar al menos dos compuestos de neumáticos distintos",
+        "Apagar el motor en boxes"
+      ],
+      "correctIndex": 2,
+      "points": 120
+    }
+  ],
+  "genderQuizzes": {
+    "hombre": {
+      "gender": "hombre",
+      "phase": "LOBBY",
+      "currentQuestionIndex": 0,
+      "questionStartedAt": null,
+      "durationSec": 10,
+      "selections": {},
+      "skippedBy": [],
+      "stoppedBy": null,
+      "questionIds": [
+        "qh-1",
+        "qh-2",
+        "qh-3",
+        "qh-4",
+        "qh-5",
+        "qh-6",
+        "qh-7",
+        "qh-8",
+        "qh-9",
+        "qh-10"
+      ]
+    },
+    "mujer": {
+      "gender": "mujer",
+      "phase": "LOBBY",
+      "currentQuestionIndex": 0,
+      "questionStartedAt": null,
+      "durationSec": 10,
+      "selections": {},
+      "skippedBy": [],
+      "stoppedBy": null,
+      "questionIds": [
+        "qm-1",
+        "qm-2",
+        "qm-3",
+        "qm-4",
+        "qm-5",
+        "qm-6",
+        "qm-7",
+        "qm-8",
+        "qm-9",
+        "qm-10"
+      ]
+    }
+  },
+  "animalCards": [
+    {
+      "id": "an-1",
+      "name": "León",
+      "emoji": "🦁",
+      "hint": "Duerme casi 20 horas al día y vive en grupos donde ellas suelen organizar la caza"
+    },
+    {
+      "id": "an-2",
+      "name": "Pingüino",
+      "emoji": "🐧",
+      "hint": "Parece vestir de etiqueta todo el año y prefiere las aguas heladas del hemisferio sur"
+    },
+    {
+      "id": "an-3",
+      "name": "Pulpo",
+      "emoji": "🐙",
+      "hint": "Tiene tres corazones, sangre azul y escapa por rendijas diminutas bajo el mar"
+    },
+    {
+      "id": "an-4",
+      "name": "Jirafa",
+      "emoji": "🦒",
+      "hint": "Duerme apenas unos minutos seguidos y detecta peligros a lo lejos antes que el resto"
+    },
+    {
+      "id": "an-5",
+      "name": "Canguro",
+      "emoji": "🦘",
+      "hint": "No puede caminar hacia atrás y recorre zonas áridas de Oceanía a gran velocidad"
+    },
+    {
+      "id": "an-6",
+      "name": "Flamenco",
+      "emoji": "🦩",
+      "hint": "Debe su tono característico a lo que come y suele descansar en equilibrio"
+    },
+    {
+      "id": "an-7",
+      "name": "Delfín",
+      "emoji": "🐬",
+      "hint": "Usa un silbido único como nombre propio para reconocerse dentro de su grupo"
+    },
+    {
+      "id": "an-8",
+      "name": "Camaleón",
+      "emoji": "🦎",
+      "hint": "Mueve cada ojo de forma independiente y cambia su aspecto según su estado de ánimo"
+    },
+    {
+      "id": "an-9",
+      "name": "Panda",
+      "emoji": "🐼",
+      "hint": "Tiene sistema digestivo de carnívoro pero pasa medio día masticando una sola planta"
+    },
+    {
+      "id": "an-10",
+      "name": "Murciélago",
+      "emoji": "🦇",
+      "hint": "Se orienta con ecos en la oscuridad y descansa al revés"
+    },
+    {
+      "id": "an-11",
+      "name": "Llama",
+      "emoji": "🦙",
+      "hint": "Es pariente andino del camello y marca distancia cuando algo le molesta"
+    },
+    {
+      "id": "an-12",
+      "name": "Tiburón",
+      "emoji": "🦈",
+      "hint": "Su esqueleto es de cartílago y muchas de sus especies deben moverse sin parar"
+    },
+    {
+      "id": "an-13",
+      "name": "Búho",
+      "emoji": "🦉",
+      "hint": "Su vuelo es prácticamente silencioso y escucha con precisión milimétrica de noche"
+    },
+    {
+      "id": "an-14",
+      "name": "Elefante",
+      "emoji": "🐘",
+      "hint": "Reconoce su reflejo en un espejo y recuerda rutas hacia el agua por décadas"
+    },
+    {
+      "id": "an-15",
+      "name": "Perezoso",
+      "emoji": "🦥",
+      "hint": "Baja a tierra solo una vez por semana y su metabolismo es extraordinariamente lento"
+    },
+    {
+      "id": "an-16",
+      "name": "Cocodrilo",
+      "emoji": "🐊",
+      "hint": "Convivió con dinosaurios y pasa horas inmóvil al sol regulando su temperatura"
+    }
+  ],
+  "animalGame": {
+    "mode": "forehead",
+    "phase": "IDLE",
+    "activeGuestId": null,
+    "activeGuestName": null,
+    "currentAnimalId": null,
+    "questionsUsed": 0,
+    "maxQuestions": 10,
+    "lastAnswerYesNo": null,
+    "pointsEarned": 0,
+    "roundId": 0
+  },
+  "duelQuestions": [
+    {
+      "id": "dq-can-1",
+      "category": "Canciones",
+      "question": "¿Qué banda lanzó en 2000 el himno \"In the End\" con Chester Bennington?",
+      "options": [
+        "Coldplay",
+        "Green Day",
+        "Muse",
+        "Linkin Park"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-can-2",
+      "category": "Canciones",
+      "question": "¿Qué artista colombiana canta junto a Bizarrap la \"Music Sessions #53\"?",
+      "options": [
+        "Tini",
+        "Karol G",
+        "Shakira",
+        "Rosalía"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-can-3",
+      "category": "Canciones",
+      "question": "¿Qué banda argentina canta el clásico \"De Música Ligera\"?",
+      "options": [
+        "Soda Stereo",
+        "Babasónicos",
+        "Enanitos Verdes",
+        "Los Fabulosos Cadillacs"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-can-4",
+      "category": "Canciones",
+      "question": "¿Quién interpreta el éxito mundial \"Blinding Lights\"?",
+      "options": [
+        "Bruno Mars",
+        "The Weeknd",
+        "Post Malone",
+        "Drake"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-can-5",
+      "category": "Canciones",
+      "question": "¿Qué banda británica grabó la mítica ópera rock \"Bohemian Rhapsody\"?",
+      "options": [
+        "Pink Floyd",
+        "The Rolling Stones",
+        "The Beatles",
+        "Queen"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-can-6",
+      "category": "Canciones",
+      "question": "¿De qué país es la cantante Rosalía, autora de \"Motomami\"?",
+      "options": [
+        "Argentina",
+        "Colombia",
+        "España",
+        "México"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-can-7",
+      "category": "Canciones",
+      "question": "¿Qué cantante puertorriqueño interpreta junto a Daddy Yankee el hit mundial \"Despacito\"?",
+      "options": [
+        "Luis Fonsi",
+        "Chayanne",
+        "Ricky Martin",
+        "Marc Anthony"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-can-8",
+      "category": "Canciones",
+      "question": "¿Qué canción de Michael Jackson popularizó el paso \"Moonwalk\" en 1983?",
+      "options": [
+        "Bad",
+        "Billie Jean",
+        "Beat It",
+        "Smooth Criminal"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-can-9",
+      "category": "Canciones",
+      "question": "¿Qué cantante argentina lanzó el álbum \"Cupido\" en 2023?",
+      "options": [
+        "Lali",
+        "María Becerra",
+        "Tini Stoessel",
+        "Emilia Mernes"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-can-10",
+      "category": "Canciones",
+      "question": "¿Qué grupo sueco triunfó con el clásico disco \"Dancing Queen\"?",
+      "options": [
+        "Roxette",
+        "ABBA",
+        "Ace of Base",
+        "Europe"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-can-11",
+      "category": "Canciones",
+      "question": "¿Cuál es el verdadero nombre artístico de \"Bad Bunny\"?",
+      "options": [
+        "José Álvaro Osorio",
+        "Juan Luis Londoño",
+        "Ramón Luis Ayala",
+        "Benito Antonio Martínez Ocasio"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-can-12",
+      "category": "Canciones",
+      "question": "¿Qué banda estadounidense canta \"Smells Like Teen Spirit\"?",
+      "options": [
+        "Nirvana",
+        "Soundgarden",
+        "Pearl Jam",
+        "Foo Fighters"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-can-13",
+      "category": "Canciones",
+      "question": "¿Qué cantante británica interpreta \"Rolling in the Deep\" y \"Hello\"?",
+      "options": [
+        "Adele",
+        "Dua Lipa",
+        "Amy Winehouse",
+        "Jessie J"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-can-14",
+      "category": "Canciones",
+      "question": "¿Qué canción de Shakira fue el himno oficial del Mundial de Sudáfrica 2010?",
+      "options": [
+        "Hips Don't Lie",
+        "Waka Waka",
+        "Loca",
+        "La La La"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-can-15",
+      "category": "Canciones",
+      "question": "¿Qué banda británica canta \"Yellow\" y \"Viva la Vida\"?",
+      "options": [
+        "Radiohead",
+        "Oasis",
+        "Coldplay",
+        "Keane"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-can-16",
+      "category": "Canciones",
+      "question": "¿Qué músico argentino fue líder de Patricio Rey y sus Redonditos de Ricota?",
+      "options": [
+        "Fito Páez",
+        "Andrés Calamaro",
+        "Charly García",
+        "Indio Solari"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-can-17",
+      "category": "Canciones",
+      "question": "¿Quién canta \"Flowers\", ganadora del Grammy a Grabación del Año?",
+      "options": [
+        "Selena Gomez",
+        "Katy Perry",
+        "Ariana Grande",
+        "Miley Cyrus"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-can-18",
+      "category": "Canciones",
+      "question": "¿Qué banda de rock lanzó \"Numb\" y \"Crawling\" en la década del 2000?",
+      "options": [
+        "Limp Bizkit",
+        "System of a Down",
+        "Linkin Park",
+        "Evanescence"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-can-19",
+      "category": "Canciones",
+      "question": "¿Qué productor argentino creó las famosas \"BZRP Music Sessions\"?",
+      "options": [
+        "Trueno",
+        "Bizarrap",
+        "Wos",
+        "Duki"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-can-20",
+      "category": "Canciones",
+      "question": "¿Qué artista colombiana publicó el exitoso álbum \"Mañana Será Bonito\"?",
+      "options": [
+        "Karol G",
+        "Farina",
+        "Greeicy",
+        "Shakira"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-can-21",
+      "category": "Canciones",
+      "question": "¿Qué tema de Elton John comparte título con una película biográfica sobre su vida?",
+      "options": [
+        "Rocket Man",
+        "Tiny Dancer",
+        "Candle in the Wind",
+        "Your Song"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-can-22",
+      "category": "Canciones",
+      "question": "¿Qué banda de Los Ángeles canta \"Californication\" y \"Under the Bridge\"?",
+      "options": [
+        "The Offspring",
+        "Blink-182",
+        "Red Hot Chili Peppers",
+        "Incubus"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-can-23",
+      "category": "Canciones",
+      "question": "¿Quién canta el éxito pop \"Levitating\" y \"Don't Start Now\"?",
+      "options": [
+        "Bebe Rexha",
+        "Dua Lipa",
+        "Billie Eilish",
+        "Camila Cabello"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-can-24",
+      "category": "Canciones",
+      "question": "¿Qué tema clásico de Los Auténticos Decadentes dice \"Vení Raquel\"?",
+      "options": [
+        "El Murguero",
+        "Loco (Tu Forma de Ser)",
+        "La Guitarra",
+        "Vení Raquel"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-can-25",
+      "category": "Canciones",
+      "question": "¿Qué cantante estadounidense ganó múltiples Grammys con \"Bad Guy\"?",
+      "options": [
+        "Halsey",
+        "Billie Eilish",
+        "Olivia Rodrigo",
+        "Lorde"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-can-26",
+      "category": "Canciones",
+      "question": "¿Qué canción de Ed Sheeran fue la más reproducida de Spotify durante años antes de Blinding Lights?",
+      "options": [
+        "Shape of You",
+        "Photograph",
+        "Thinking Out Loud",
+        "Perfect"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-can-27",
+      "category": "Canciones",
+      "question": "¿De qué película de Disney es la canción \"Let It Go\" (\"Libre Soy\")?",
+      "options": [
+        "Encanto",
+        "Moana",
+        "Enredados",
+        "Frozen"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-can-28",
+      "category": "Canciones",
+      "question": "¿Qué cantante mexicano canta junto a Peso Pluma o es famoso por \"Ella Baila Sola\" (con Eslabón Armado)?",
+      "options": [
+        "Christian Nodal",
+        "Carín León",
+        "Peso Pluma",
+        "Natanael Cano"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-can-29",
+      "category": "Canciones",
+      "question": "¿Qué banda irlandesa lanzó \"With or Without You\" y \"One\"?",
+      "options": [
+        "The Cranberries",
+        "The Script",
+        "U2",
+        "Snow Patrol"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-can-30",
+      "category": "Canciones",
+      "question": "¿Qué cantante argentino compuso \"El Amor Después del Amor\"?",
+      "options": [
+        "Fito Páez",
+        "Gustavo Cerati",
+        "Luis Alberto Spinetta",
+        "León Gieco"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-can-31",
+      "category": "Canciones",
+      "question": "¿Qué canción de Daddy Yankee marcó el auge mundial del reggaetón en 2004?",
+      "options": [
+        "Con Calma",
+        "Limbo",
+        "Dura",
+        "Gasolina"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-can-32",
+      "category": "Canciones",
+      "question": "¿Qué exintegrante de One Direction canta \"As It Was\" y \"Watermelon Sugar\"?",
+      "options": [
+        "Niall Horan",
+        "Harry Styles",
+        "Liam Payne",
+        "Zayn Malik"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-can-33",
+      "category": "Canciones",
+      "question": "¿Qué banda australiana canta \"Highway to Hell\" y \"Back in Black\"?",
+      "options": [
+        "INXS",
+        "Midnight Oil",
+        "Tame Impala",
+        "AC/DC"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-can-34",
+      "category": "Canciones",
+      "question": "¿Qué cantante brasileña lanzó el éxito global \"Envolver\"?",
+      "options": [
+        "Pabllo Vittar",
+        "Ludmilla",
+        "Anitta",
+        "Ivete Sangalo"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-can-35",
+      "category": "Canciones",
+      "question": "¿Qué banda de K-Pop lanzó el hit en inglés \"Dynamite\"?",
+      "options": [
+        "BTS",
+        "Stray Kids",
+        "EXO",
+        "BLACKPINK"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-can-36",
+      "category": "Canciones",
+      "question": "¿Quién canta \"Uptown Funk\" junto al productor Mark Ronson?",
+      "options": [
+        "Justin Timberlake",
+        "Bruno Mars",
+        "Pharrell Williams",
+        "Jason Derulo"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-can-37",
+      "category": "Canciones",
+      "question": "¿Qué artista español grabó con Bizarrap la BZRP Music Sessions #52 (\"Quédate\")?",
+      "options": [
+        "Quevedo",
+        "Saiko",
+        "Rels B",
+        "C. Tangana"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-can-38",
+      "category": "Canciones",
+      "question": "¿Qué canción clásica de The Beatles dice \"All you need is...\"?",
+      "options": [
+        "Music",
+        "Hope",
+        "Peace",
+        "Love"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-can-39",
+      "category": "Canciones",
+      "question": "¿Qué grupo mexicano de synth-pop canta el clásico \"Rosa Pastel\"?",
+      "options": [
+        "Miranda!",
+        "Camila",
+        "Belanova",
+        "La Oreja de Van Gogh"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-can-40",
+      "category": "Canciones",
+      "question": "¿Qué banda pop-rock argentina canta \"Don\" (\"Es un solo...\")?",
+      "options": [
+        "Estelares",
+        "Miranda!",
+        "Tan Biónica",
+        "Airbag"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-his-1",
+      "category": "Historia",
+      "question": "¿En qué año cayó el Muro de Berlín?",
+      "options": [
+        "1989",
+        "1979",
+        "1993",
+        "1985"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-his-2",
+      "category": "Historia",
+      "question": "¿Qué civilización antigua construyó la ciudadela de Machu Picchu?",
+      "options": [
+        "Azteca",
+        "Maya",
+        "Olmeca",
+        "Inca"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-his-3",
+      "category": "Historia",
+      "question": "¿En qué año llegó Cristóbal Colón a América?",
+      "options": [
+        "1453",
+        "1492",
+        "1532",
+        "1519"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-his-4",
+      "category": "Historia",
+      "question": "¿Quién fue el primer ser humano en pisar la Luna en 1969?",
+      "options": [
+        "Yuri Gagarin",
+        "Michael Collins",
+        "Neil Armstrong",
+        "Buzz Aldrin"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-his-5",
+      "category": "Historia",
+      "question": "¿En qué país comenzó la Revolución Industrial en el siglo XVIII?",
+      "options": [
+        "Gran Bretaña",
+        "Estados Unidos",
+        "Alemania",
+        "Francia"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-his-6",
+      "category": "Historia",
+      "question": "¿Quién fue la última reina gobernante del Antiguo Egipto ptolemaico?",
+      "options": [
+        "Nefertiti",
+        "Cleopatra VII",
+        "Hatshepsut",
+        "Isis"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-his-7",
+      "category": "Historia",
+      "question": "¿En qué fecha se declaró la Independencia de Argentina?",
+      "options": [
+        "25 de mayo de 1810",
+        "20 de junio de 1820",
+        "17 de agosto de 1850",
+        "9 de julio de 1816"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-his-8",
+      "category": "Historia",
+      "question": "¿Qué acontecimiento histórico inició en París el 14 de julio de 1789?",
+      "options": [
+        "La Guerra de los Cien Años",
+        "La Comuna de París",
+        "La Toma de la Bastilla (Revolución Francesa)",
+        "La Batalla de Waterloo"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-his-9",
+      "category": "Historia",
+      "question": "¿Quién inventó la imprenta de tipos móviles en Europa alrededor de 1440?",
+      "options": [
+        "Johannes Gutenberg",
+        "Galileo Galilei",
+        "Martín Lutero",
+        "Leonardo da Vinci"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-his-10",
+      "category": "Historia",
+      "question": "¿En qué año terminó la Segunda Guerra Mundial?",
+      "options": [
+        "1941",
+        "1945",
+        "1947",
+        "1943"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-his-11",
+      "category": "Historia",
+      "question": "¿Qué imperio construyó el Coliseo en la ciudad de Roma?",
+      "options": [
+        "Imperio Bizantino",
+        "Imperio Otomano",
+        "Imperio Griego",
+        "Imperio Romano"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-his-12",
+      "category": "Historia",
+      "question": "¿Quién fue el primer presidente de los Estados Unidos?",
+      "options": [
+        "Thomas Jefferson",
+        "Benjamin Franklin",
+        "George Washington",
+        "Abraham Lincoln"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-his-13",
+      "category": "Historia",
+      "question": "¿Qué famoso barco se hundió en su viaje inaugural en abril de 1912?",
+      "options": [
+        "Olympic",
+        "Lusitania",
+        "RMS Titanic",
+        "Britannic"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-his-14",
+      "category": "Historia",
+      "question": "¿Quién cruzó los Andes al mando del Ejército Libertador en 1817?",
+      "options": [
+        "Manuel Belgrano",
+        "Bernardo O'Higgins",
+        "Simón Bolívar",
+        "José de San Martín"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-his-15",
+      "category": "Historia",
+      "question": "¿En qué país nació Nelson Mandela, símbolo contra el apartheid?",
+      "options": [
+        "Etiopía",
+        "Sudáfrica",
+        "Kenia",
+        "Nigeria"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-his-16",
+      "category": "Historia",
+      "question": "¿Cuál de las Siete Maravillas del Mundo Antiguo aún sigue en pie?",
+      "options": [
+        "La Gran Pirámide de Guiza",
+        "El Coloso de Rodas",
+        "Los Jardines Colgantes",
+        "El Faro de Alejandría"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-his-17",
+      "category": "Historia",
+      "question": "¿Qué ciudad fue destruida por la erupción del volcán Vesubio en el año 79 d.C.?",
+      "options": [
+        "Esparta",
+        "Pompeya",
+        "Atenas",
+        "Cartago"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-his-18",
+      "category": "Historia",
+      "question": "¿Quién fue el primer cosmonauta en viajar al espacio exterior en 1961?",
+      "options": [
+        "Yuri Gagarin",
+        "Valentina Tereshkova",
+        "John Glenn",
+        "Alan Shepard"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-his-19",
+      "category": "Historia",
+      "question": "¿Qué muralista y pintora mexicana estuvo casada con Diego Rivera?",
+      "options": [
+        "Remedios Varo",
+        "Leonora Carrington",
+        "María Izquierdo",
+        "Frida Kahlo"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-his-20",
+      "category": "Historia",
+      "question": "¿Qué tratado puso fin oficialmente a la Primera Guerra Mundial en 1919?",
+      "options": [
+        "Tratado de París de 1898",
+        "Paz de Westfalia",
+        "Tratado de Versalles",
+        "Tratado de Tordesillas"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-his-21",
+      "category": "Historia",
+      "question": "¿Qué emperador francés fue derrotado definitivamente en la Batalla de Waterloo en 1815?",
+      "options": [
+        "Luis XIV",
+        "Napoleón Bonaparte",
+        "Carlos Magno",
+        "Napoleón III"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-his-22",
+      "category": "Historia",
+      "question": "¿En qué siglo se produjo el Renacimiento en Italia?",
+      "options": [
+        "Siglos XI–XII",
+        "Siglo XVIII",
+        "Siglos XV–XVI",
+        "Siglo XIX"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-his-23",
+      "category": "Historia",
+      "question": "¿Quién creó la bandera de Argentina en 1812?",
+      "options": [
+        "Manuel Belgrano",
+        "Cornelio Saavedra",
+        "Mariano Moreno",
+        "Bernardino Rivadavia"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-his-24",
+      "category": "Historia",
+      "question": "¿Cuál era la capital del Imperio Azteca, fundada en un lago?",
+      "options": [
+        "Chichén Itzá",
+        "Cuzco",
+        "Teotihuacán",
+        "Tenochtitlán"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-his-25",
+      "category": "Historia",
+      "question": "¿Qué país lideró Mahatma Gandhi hacia la independencia con protesta pacífica?",
+      "options": [
+        "Pakistán",
+        "India",
+        "Sri Lanka",
+        "Bangladés"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-his-26",
+      "category": "Historia",
+      "question": "¿Qué muro antiguo de más de 20.000 km fue construido por dinastías chinas para proteger su frontera norte?",
+      "options": [
+        "Gran Muralla China",
+        "Muralla de Adriano",
+        "Fuerte Rojo",
+        "Murallas de Constantinopla"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-his-27",
+      "category": "Historia",
+      "question": "¿Qué científica ganó dos premios Nobel en distintas disciplinas (Física y Química)?",
+      "options": [
+        "Jane Goodall",
+        "Ada Lovelace",
+        "Rosalind Franklin",
+        "Marie Curie"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-his-28",
+      "category": "Historia",
+      "question": "¿Qué año marcó la disolución oficial de la Unión Soviética (URSS)?",
+      "options": [
+        "1989",
+        "1987",
+        "1991",
+        "1995"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-his-29",
+      "category": "Historia",
+      "question": "¿Qué rey macedonio formó un vasto imperio desde Grecia hasta la India en la Antigüedad?",
+      "options": [
+        "Ciro el Grande",
+        "Julio César",
+        "Alejandro Magno",
+        "Leónidas"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-his-30",
+      "category": "Historia",
+      "question": "¿Qué ruta comercial conectó históricamente a China con el mar Mediterráneo?",
+      "options": [
+        "Camino Real",
+        "Ruta de la Seda",
+        "Ruta Atlántica",
+        "Ruta del Oro"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-his-31",
+      "category": "Historia",
+      "question": "¿En qué ciudad japonesa cayó la primera bomba atómica el 6 de agosto de 1945?",
+      "options": [
+        "Kioto",
+        "Tokio",
+        "Osaka",
+        "Hiroshima"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-his-32",
+      "category": "Historia",
+      "question": "¿Quién pronunció el célebre discurso \"I Have a Dream\" (\"Tengo un sueño\") en 1963?",
+      "options": [
+        "Martin Luther King Jr.",
+        "Barack Obama",
+        "Malcolm X",
+        "John F. Kennedy"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-his-33",
+      "category": "Historia",
+      "question": "¿Qué sistema de escritura usaban los antiguos egipcios en templos y tumbas?",
+      "options": [
+        "Jeroglíficos",
+        "Runas",
+        "Alfabeto cirílico",
+        "Cuneiforme"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-his-34",
+      "category": "Historia",
+      "question": "¿Qué líder venezolano fue conocido como \"El Libertador\" de varias naciones sudamericanas?",
+      "options": [
+        "Antonio José de Sucre",
+        "José Artigas",
+        "Francisco de Miranda",
+        "Simón Bolívar"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-his-35",
+      "category": "Historia",
+      "question": "¿En qué país comenzó el sistema de democracia directa en la ciudad-estado de Atenas?",
+      "options": [
+        "Italia",
+        "Grecia",
+        "Egipto",
+        "Turquía"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-his-36",
+      "category": "Historia",
+      "question": "¿Qué navegante portugués encabezó la expedición que inició la primera vuelta al mundo en 1519?",
+      "options": [
+        "Vasco da Gama",
+        "Bartolomé Díaz",
+        "Fernando de Magallanes",
+        "Américo Vespucio"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-his-37",
+      "category": "Historia",
+      "question": "¿En qué década se lanzó al público la World Wide Web (WWW) creada por Tim Berners-Lee?",
+      "options": [
+        "Años 1990",
+        "Años 1970",
+        "Años 1980",
+        "Años 2000"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-his-38",
+      "category": "Historia",
+      "question": "¿Qué reina británica dio nombre a toda una era del siglo XIX (1837–1901)?",
+      "options": [
+        "Ana",
+        "Isabel II",
+        "Isabel I",
+        "Victoria"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-his-39",
+      "category": "Historia",
+      "question": "¿Cuál era el nombre del proyecto secreto estadounidense que desarrolló las primeras armas nucleares?",
+      "options": [
+        "Operación Overlord",
+        "Proyecto Apolo",
+        "Proyecto Manhattan",
+        "Proyecto Enigma"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-his-40",
+      "category": "Historia",
+      "question": "¿Qué pueblo europeo originario de Escandinavia navegó hasta América del Norte siglos antes de Colón?",
+      "options": [
+        "Fenicios",
+        "Vikingos",
+        "Visigodos",
+        "Celtas"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-1",
+      "category": "Cultura General",
+      "question": "¿Cuál es el océano más grande y profundo de la Tierra?",
+      "options": [
+        "Océano Ártico",
+        "Océano Atlántico",
+        "Océano Índico",
+        "Océano Pacífico"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-2",
+      "category": "Cultura General",
+      "question": "¿Qué país tiene forma de bota en el mapa de Europa?",
+      "options": [
+        "Grecia",
+        "Italia",
+        "Portugal",
+        "Croacia"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-3",
+      "category": "Cultura General",
+      "question": "¿Cuál es la capital de Australia?",
+      "options": [
+        "Melbourne",
+        "Sídney",
+        "Canberra",
+        "Brisbane"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-4",
+      "category": "Cultura General",
+      "question": "¿Cuál es el idioma oficial más hablado en Brasil?",
+      "options": [
+        "Portugués",
+        "Español",
+        "Francés",
+        "Italiano"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-5",
+      "category": "Cultura General",
+      "question": "¿Cuántos días tiene un año bisiesto?",
+      "options": [
+        "365",
+        "364",
+        "366",
+        "367"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-6",
+      "category": "Cultura General",
+      "question": "¿En qué ciudad se encuentra el Museo del Louvre?",
+      "options": [
+        "París",
+        "Madrid",
+        "Londres",
+        "Roma"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-7",
+      "category": "Cultura General",
+      "question": "¿Cuál es el río más largo de América del Sur?",
+      "options": [
+        "Río Orinoco",
+        "Río Amazonas",
+        "Río Uruguay",
+        "Río Paraná"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-8",
+      "category": "Cultura General",
+      "question": "¿Qué moneda oficial se utiliza en Japón?",
+      "options": [
+        "Yuan",
+        "Won",
+        "Baht",
+        "Yen"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-9",
+      "category": "Cultura General",
+      "question": "¿Quién escribió la novela \"Don Quijote de la Mancha\"?",
+      "options": [
+        "Federico García Lorca",
+        "Gabriel García Márquez",
+        "Miguel de Cervantes",
+        "Lope de Vega"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-10",
+      "category": "Cultura General",
+      "question": "¿Cuántos colores tiene tradicionalmente el arcoíris?",
+      "options": [
+        "8",
+        "6",
+        "5",
+        "7"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-11",
+      "category": "Cultura General",
+      "question": "¿Cuál es el país más grande del mundo por superficie territorial?",
+      "options": [
+        "Rusia",
+        "Estados Unidos",
+        "China",
+        "Canadá"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-12",
+      "category": "Cultura General",
+      "question": "¿De qué país es originario el plato tradicional llamado \"paella\"?",
+      "options": [
+        "Perú",
+        "España",
+        "Italia",
+        "México"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-13",
+      "category": "Cultura General",
+      "question": "¿Cuál es el estado o país soberano más pequeño del mundo en superficie?",
+      "options": [
+        "Mónaco",
+        "San Marino",
+        "Ciudad del Vaticano",
+        "Malta"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-14",
+      "category": "Cultura General",
+      "question": "¿Qué hoja aparece en el centro de la bandera de Canadá?",
+      "options": [
+        "Hoja de roble",
+        "Hoja de laurel",
+        "Hoja de olivo",
+        "Hoja de arce"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-15",
+      "category": "Cultura General",
+      "question": "¿Cuál es la montaña más alta del mundo medida desde el nivel del mar?",
+      "options": [
+        "Monte Everest",
+        "Aconcagua",
+        "Kilimanjaro",
+        "K2"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-16",
+      "category": "Cultura General",
+      "question": "¿Quién pintó \"La Gioconda\" (Mona Lisa)?",
+      "options": [
+        "Miguel Ángel",
+        "Leonardo da Vinci",
+        "Rafael Sanzio",
+        "Sandro Botticelli"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-17",
+      "category": "Cultura General",
+      "question": "¿Cuántas letras tiene el abecedario español oficial actual?",
+      "options": [
+        "27",
+        "28",
+        "29",
+        "26"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-18",
+      "category": "Cultura General",
+      "question": "¿Qué famosa torre inclinada se encuentra en Italia?",
+      "options": [
+        "Torre de Belém",
+        "Torre de Pisa",
+        "Torre Eiffel",
+        "Big Ben"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-19",
+      "category": "Cultura General",
+      "question": "¿Cuál es la capital de Corea del Sur?",
+      "options": [
+        "Incheon",
+        "Busan",
+        "Seúl",
+        "Tokio"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-20",
+      "category": "Cultura General",
+      "question": "¿Qué instrumento musical tiene 88 teclas estándar (blancas y negras)?",
+      "options": [
+        "Órgano de mano",
+        "Arpa",
+        "Acordeón",
+        "Piano"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-21",
+      "category": "Cultura General",
+      "question": "¿En qué continente se encuentra el desierto del Sahara?",
+      "options": [
+        "Asia",
+        "África",
+        "Oceanía",
+        "América"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-22",
+      "category": "Cultura General",
+      "question": "¿Qué número representa la letra romana \"L\"?",
+      "options": [
+        "100",
+        "500",
+        "10",
+        "50"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-23",
+      "category": "Cultura General",
+      "question": "¿Qué país regaló la Estatua de la Libertad a Estados Unidos?",
+      "options": [
+        "Francia",
+        "España",
+        "Reino Unido",
+        "Italia"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-24",
+      "category": "Cultura General",
+      "question": "¿Cuál es el continente donde NO hay países sino solo territorio de investigación internacional?",
+      "options": [
+        "Europa",
+        "Oceanía",
+        "Antártida",
+        "América"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-25",
+      "category": "Cultura General",
+      "question": "¿Quién escribió la obra literaria \"Cien años de soledad\"?",
+      "options": [
+        "Jorge Luis Borges",
+        "Mario Vargas Llosa",
+        "Gabriel García Márquez",
+        "Julio Cortázar"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-26",
+      "category": "Cultura General",
+      "question": "¿Cuál es el ingrediente principal del guacamole tradicional?",
+      "options": [
+        "Pepino",
+        "Palta / Aguacate",
+        "Espinaca",
+        "Calabacín"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-27",
+      "category": "Cultura General",
+      "question": "¿En qué país está ubicada la famosa Sagrada Familia diseñada por Antoni Gaudí?",
+      "options": [
+        "España",
+        "Argentina",
+        "Francia",
+        "Portugal"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-28",
+      "category": "Cultura General",
+      "question": "¿Qué cordillera recorre el oeste de América del Sur desde Venezuela hasta Tierra del Fuego?",
+      "options": [
+        "Montañas Rocosas",
+        "Los Alpes",
+        "Los Pirineos",
+        "Cordillera de los Andes"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-29",
+      "category": "Cultura General",
+      "question": "¿Cuál es la capital de Canadá?",
+      "options": [
+        "Vancouver",
+        "Ottawa",
+        "Montreal",
+        "Toronto"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-30",
+      "category": "Cultura General",
+      "question": "¿Cómo se llama el arte japonés de plegar papel para crear figuras?",
+      "options": [
+        "Kintsugi",
+        "Ikebana",
+        "Origami",
+        "Bonsái"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-31",
+      "category": "Cultura General",
+      "question": "¿Qué piedra preciosa es famosa por su intenso color verde?",
+      "options": [
+        "Zafiro",
+        "Rubí",
+        "Amatista",
+        "Esmeralda"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-32",
+      "category": "Cultura General",
+      "question": "¿Cuántos lados tiene un hexágono?",
+      "options": [
+        "6",
+        "8",
+        "5",
+        "7"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-33",
+      "category": "Cultura General",
+      "question": "¿Qué ciudad turca es famosa por estar dividida entre Europa y Asia?",
+      "options": [
+        "Ankara",
+        "Esmirna",
+        "Antalya",
+        "Estambul"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-34",
+      "category": "Cultura General",
+      "question": "¿Qué bebida tradicional argentina, uruguaya y paraguaya se prepara con yerba y bombilla?",
+      "options": [
+        "Chicha",
+        "Atole",
+        "Mate",
+        "Horchata"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-35",
+      "category": "Cultura General",
+      "question": "¿Cuántas cartas tiene una baraja española clásica completa (sin comodines, contando 8 y 9)?",
+      "options": [
+        "54",
+        "48",
+        "40",
+        "52"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-36",
+      "category": "Cultura General",
+      "question": "¿En qué país se encuentran las pirámides de Teotihuacán?",
+      "options": [
+        "México",
+        "Bolivia",
+        "Perú",
+        "Guatemala"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-37",
+      "category": "Cultura General",
+      "question": "¿Cuál es el nombre de la agencia espacial estadounidense?",
+      "options": [
+        "NASA",
+        "ESA",
+        "JAXA",
+        "CONAE"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-38",
+      "category": "Cultura General",
+      "question": "¿Cuál es la capital de Egipto?",
+      "options": [
+        "Alejandría",
+        "Asuán",
+        "Luxor",
+        "El Cairo"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-39",
+      "category": "Cultura General",
+      "question": "¿Qué signo zodiacal está representado por un arquero / centauro?",
+      "options": [
+        "Acuario",
+        "Sagitario",
+        "Capricornio",
+        "Escorpio"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cul-40",
+      "category": "Cultura General",
+      "question": "¿Qué país tiene a Lima como su capital?",
+      "options": [
+        "Colombia",
+        "Ecuador",
+        "Perú",
+        "Bolivia"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-1",
+      "category": "Cine y Series",
+      "question": "¿Cómo se llama el reino ficticio donde transcurre gran parte de \"Frozen\"?",
+      "options": [
+        "Narnia",
+        "Genovia",
+        "Arendelle",
+        "Westeros"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-2",
+      "category": "Cine y Series",
+      "question": "¿Cuál es el nombre del profesor en la serie \"La Casa de Papel\"?",
+      "options": [
+        "Sergio Marquina",
+        "Agustín Ramos",
+        "Andrés de Fonollosa",
+        "Aníbal Cortés"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-3",
+      "category": "Cine y Series",
+      "question": "¿Qué actor interpreta a Iron Man (Tony Stark) en el Universo Marvel?",
+      "options": [
+        "Mark Ruffalo",
+        "Robert Downey Jr.",
+        "Chris Hemsworth",
+        "Chris Evans"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-4",
+      "category": "Cine y Series",
+      "question": "¿En qué pueblo ficticio transcurre la serie \"Stranger Things\"?",
+      "options": [
+        "Riverdale",
+        "Sunnydale",
+        "Derry",
+        "Hawkins"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-5",
+      "category": "Cine y Series",
+      "question": "¿Cómo se llama la cafetería donde se reúnen los protagonistas de \"Friends\"?",
+      "options": [
+        "Monk's Café",
+        "Central Perk",
+        "MacLaren's",
+        "Luke's Diner"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-6",
+      "category": "Cine y Series",
+      "question": "¿Quién es el director de la película \"Titanic\" y \"Avatar\"?",
+      "options": [
+        "Ridley Scott",
+        "Christopher Nolan",
+        "Steven Spielberg",
+        "James Cameron"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-7",
+      "category": "Cine y Series",
+      "question": "¿Qué película surcoreana hizo historia ganando el Óscar a Mejor Película en 2020?",
+      "options": [
+        "Parásitos",
+        "Oldboy",
+        "Tren a Busan",
+        "Minari"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-8",
+      "category": "Cine y Series",
+      "question": "¿Cuál es el nombre del vaquero protagonista de \"Toy Story\"?",
+      "options": [
+        "Buzz",
+        "Rex",
+        "Woody",
+        "Jessie"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-9",
+      "category": "Cine y Series",
+      "question": "¿Qué famoso lema dice el Tío Ben a Peter Parker?",
+      "options": [
+        "Siempre adelante",
+        "Que la fuerza te acompañe",
+        "Un gran poder conlleva una gran responsabilidad",
+        "Al infinito y más allá"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-10",
+      "category": "Cine y Series",
+      "question": "¿Qué profesor de química se convierte en productor en \"Breaking Bad\"?",
+      "options": [
+        "Walter White",
+        "Saul Goodman",
+        "Hank Schrader",
+        "Gus Fring"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-11",
+      "category": "Cine y Series",
+      "question": "¿En qué escuela mágica estudia Harry Potter?",
+      "options": [
+        "Ilvermorny",
+        "Hogwarts",
+        "Durmstrang",
+        "Beauxbatons"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-12",
+      "category": "Cine y Series",
+      "question": "¿Cómo se llama el león protagonista de \"El Rey León\"?",
+      "options": [
+        "Mufasa",
+        "Scar",
+        "Kovu",
+        "Simba"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-13",
+      "category": "Cine y Series",
+      "question": "¿Qué actriz protagonizó \"Barbie\" (2023) dirigida por Greta Gerwig?",
+      "options": [
+        "Scarlett Johansson",
+        "Margot Robbie",
+        "Anne Hathaway",
+        "Emma Stone"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-14",
+      "category": "Cine y Series",
+      "question": "¿De qué color es la pastilla que toma Neo para despertar en \"Matrix\"?",
+      "options": [
+        "Verde",
+        "Azul",
+        "Roja",
+        "Amarilla"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-15",
+      "category": "Cine y Series",
+      "question": "¿Qué serie de animación ocurre en la ciudad de Springfield?",
+      "options": [
+        "South Park",
+        "Padre de Familia",
+        "Futurama",
+        "Los Simpson"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-16",
+      "category": "Cine y Series",
+      "question": "¿Quién compuso la icónica banda sonora de \"Star Wars\" y \"Jurassic Park\"?",
+      "options": [
+        "John Williams",
+        "Danny Elfman",
+        "Ennio Morricone",
+        "Hans Zimmer"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-17",
+      "category": "Cine y Series",
+      "question": "¿Qué película argentina ganó el Óscar a Mejor Película Internacional en 2010?",
+      "options": [
+        "El Secreto de sus Ojos",
+        "Relatos Salvajes",
+        "Argentina, 1985",
+        "Nueve Reinas"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-18",
+      "category": "Cine y Series",
+      "question": "¿Cómo se llama el ogro verde de DreamWorks que vive en un pantano?",
+      "options": [
+        "Sullivan",
+        "Gru",
+        "Fiona",
+        "Shrek"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-19",
+      "category": "Cine y Series",
+      "question": "¿Qué actor da vida al agente Jack Sparrow en \"Piratas del Caribe\"?",
+      "options": [
+        "Orlando Bloom",
+        "Johnny Depp",
+        "Geoffrey Rush",
+        "Javier Bardem"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-20",
+      "category": "Cine y Series",
+      "question": "¿Cuál es el apellido de la familia protagonista de \"Merlina\" (Wednesday)?",
+      "options": [
+        "Corleone",
+        "Munster",
+        "Addams",
+        "Targaryen"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-21",
+      "category": "Cine y Series",
+      "question": "¿Qué película de Pixar sigue a un niño llamado Miguel en el Día de Muertos?",
+      "options": [
+        "Luca",
+        "Soul",
+        "Valiente",
+        "Coco"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-22",
+      "category": "Cine y Series",
+      "question": "¿En qué serie compiten personas endeudadas en juegos infantiles por un premio multimillonario?",
+      "options": [
+        "Alice in Borderland",
+        "El Juego del Calamar",
+        "Black Mirror",
+        "Dark"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-23",
+      "category": "Cine y Series",
+      "question": "¿Qué objeto debe destruirse en el Monte del Destino en \"El Señor de los Anillos\"?",
+      "options": [
+        "La Varita de Saúco",
+        "La Piedra Filosofal",
+        "El Anillo Único",
+        "El Teseracto"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-24",
+      "category": "Cine y Series",
+      "question": "¿Cómo se llama la sucursal de papel donde transcurre la versión estadounidense de \"The Office\"?",
+      "options": [
+        "Dunder Mifflin",
+        "Vandelay Industries",
+        "Sterling Cooper",
+        "Wernham Hogg"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-25",
+      "category": "Cine y Series",
+      "question": "¿Qué película de Christopher Nolan trata sobre el físico J. Robert Oppenheimer?",
+      "options": [
+        "Oppenheimer",
+        "Interestelar",
+        "Tenet",
+        "Dunkerque"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-26",
+      "category": "Cine y Series",
+      "question": "¿Qué criatura busca constantemente \"su tesoro\" en \"El Señor de los Anillos\"?",
+      "options": [
+        "Saruman",
+        "Gimli",
+        "Legolas",
+        "Gollum"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-27",
+      "category": "Cine y Series",
+      "question": "¿Quién es el padre de Luke Skywalker en \"Star Wars\"?",
+      "options": [
+        "Han Solo",
+        "Darth Vader (Anakin)",
+        "Obi-Wan Kenobi",
+        "Emperador Palpatine"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-28",
+      "category": "Cine y Series",
+      "question": "¿Qué emoción amarilla es la líder original en la mente de Riley en \"Intensa-Mente\"?",
+      "options": [
+        "Ansiedad",
+        "Furia",
+        "Alegría",
+        "Tristeza"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-29",
+      "category": "Cine y Series",
+      "question": "¿Qué película musical protagonizaron Ryan Gosling y Emma Stone en 2016?",
+      "options": [
+        "Mamma Mia!",
+        "La La Land",
+        "El Gran Showman",
+        "Tick, Tick... Boom!"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-30",
+      "category": "Cine y Series",
+      "question": "¿Cómo se llama el dinosaurio azul favorito de Owen en \"Jurassic World\"?",
+      "options": [
+        "Indominus",
+        "Rexy",
+        "Delta",
+        "Blue"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-31",
+      "category": "Cine y Series",
+      "question": "¿Qué serie española sigue las historias de adolescentes en el colegio Las Encinas?",
+      "options": [
+        "Vis a Vis",
+        "Física o Química",
+        "Élite",
+        "Merlí"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-32",
+      "category": "Cine y Series",
+      "question": "¿Qué actor protagoniza la saga de acción \"John Wick\"?",
+      "options": [
+        "Keanu Reeves",
+        "Tom Cruise",
+        "Jason Statham",
+        "Liam Neeson"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-33",
+      "category": "Cine y Series",
+      "question": "¿En qué película un ratón llamado Remy sueña con ser chef en París?",
+      "options": [
+        "Ratatouille",
+        "Bichos",
+        "Los Increíbles",
+        "Up"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-34",
+      "category": "Cine y Series",
+      "question": "¿Qué automóvil clásico sirve como máquina del tiempo en \"Volver al Futuro\"?",
+      "options": [
+        "Ford Mustang",
+        "Pontiac Firebird",
+        "Chevrolet Camaro",
+        "DeLorean DMC-12"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-35",
+      "category": "Cine y Series",
+      "question": "¿Cómo se llama la casa de Hogwarts cuyos colores son verde y plateado?",
+      "options": [
+        "Gryffindor",
+        "Slytherin",
+        "Hufflepuff",
+        "Ravenclaw"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-36",
+      "category": "Cine y Series",
+      "question": "¿Qué serie de HBO narra la lucha por el Trono de Hierro en Poniente?",
+      "options": [
+        "The Last Kingdom",
+        "Vikingos",
+        "Game of Thrones",
+        "The Witcher"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-37",
+      "category": "Cine y Series",
+      "question": "¿Qué ciudad ficticia protege Batman?",
+      "options": [
+        "Central City",
+        "Star City",
+        "Metrópolis",
+        "Ciudad Gótica (Gotham)"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-38",
+      "category": "Cine y Series",
+      "question": "¿Cómo se llama el perro gran danés que resuelve misterios con Shaggy y su pandilla?",
+      "options": [
+        "Scooby-Doo",
+        "Odie",
+        "Snoopy",
+        "Pluto"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-39",
+      "category": "Cine y Series",
+      "question": "¿Qué película clásica de Disney transcurre en Hawái con un extraterrestre llamado Experimento 626?",
+      "options": [
+        "Moana",
+        "Lilo & Stitch",
+        "Atlantis",
+        "El Planeta del Tesoro"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cin-40",
+      "category": "Cine y Series",
+      "question": "¿Qué actor interpreta al fiscal Julio Strassera en \"Argentina, 1985\"?",
+      "options": [
+        "Guillermo Francella",
+        "Rodrigo de la Serna",
+        "Ricardo Darín",
+        "Leonardo Sbaraglia"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-1",
+      "category": "Ciencia",
+      "question": "¿Cuál es el elemento químico representado por el símbolo \"Au\"?",
+      "options": [
+        "Plata",
+        "Aluminio",
+        "Oro",
+        "Argón"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-2",
+      "category": "Ciencia",
+      "question": "¿Cuál es el planeta más grande del sistema solar?",
+      "options": [
+        "Saturno",
+        "Neptuno",
+        "Urano",
+        "Júpiter"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-3",
+      "category": "Ciencia",
+      "question": "¿Qué gas necesitan absorber principalmente las plantas para hacer la fotosíntesis?",
+      "options": [
+        "Dióxido de carbono",
+        "Oxígeno",
+        "Hidrógeno",
+        "Nitrógeno"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-4",
+      "category": "Ciencia",
+      "question": "¿Cuál es el símbolo químico del agua?",
+      "options": [
+        "CO2",
+        "H2O",
+        "NaCl",
+        "O2"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-5",
+      "category": "Ciencia",
+      "question": "¿Cuántos huesos tiene aproximadamente el cuerpo humano adulto?",
+      "options": [
+        "106",
+        "206",
+        "306",
+        "156"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-6",
+      "category": "Ciencia",
+      "question": "¿Qué órgano del cuerpo humano bombea la sangre a todo el organismo?",
+      "options": [
+        "Hígado",
+        "Riñón",
+        "Pulmón",
+        "Corazón"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-7",
+      "category": "Ciencia",
+      "question": "¿Cuál es la estrella más cercana a la Tierra?",
+      "options": [
+        "Alfa Centauri",
+        "Polaris",
+        "El Sol",
+        "Sirio"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-8",
+      "category": "Ciencia",
+      "question": "¿Qué físico formuló la teoría de la relatividad y la ecuación E = mc²?",
+      "options": [
+        "Albert Einstein",
+        "Nikola Tesla",
+        "Stephen Hawking",
+        "Isaac Newton"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-9",
+      "category": "Ciencia",
+      "question": "¿Cuál es el planeta conocido como el \"planeta rojo\" por el óxido de hierro en su superficie?",
+      "options": [
+        "Marte",
+        "Venus",
+        "Mercurio",
+        "Júpiter"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-10",
+      "category": "Ciencia",
+      "question": "¿A qué temperatura hierve el agua pura al nivel del mar en grados Celsius?",
+      "options": [
+        "90 °C",
+        "100 °C",
+        "80 °C",
+        "120 °C"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-11",
+      "category": "Ciencia",
+      "question": "¿Qué instrumento se utiliza para observar microorganismos y células muy pequeñas?",
+      "options": [
+        "Telescopio",
+        "Anemómetro",
+        "Microscopio",
+        "Barómetro"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-12",
+      "category": "Ciencia",
+      "question": "¿Qué vitamina produce principalmente la piel humana al exponerse de forma segura al sol?",
+      "options": [
+        "Vitamina K",
+        "Vitamina A",
+        "Vitamina C",
+        "Vitamina D"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-13",
+      "category": "Ciencia",
+      "question": "¿Cuál es el gas más abundante en la atmósfera terrestre (cerca del 78%)?",
+      "options": [
+        "Helio",
+        "Argón",
+        "Oxígeno",
+        "Nitrógeno"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-14",
+      "category": "Ciencia",
+      "question": "¿Qué científico inglés propuso la teoría de la evolución por selección natural?",
+      "options": [
+        "Charles Darwin",
+        "Louis Pasteur",
+        "Alexander Fleming",
+        "Gregor Mendel"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-15",
+      "category": "Ciencia",
+      "question": "¿Qué metal se encuentra en estado líquido a temperatura ambiente?",
+      "options": [
+        "Plomo",
+        "Mercurio",
+        "Hierro",
+        "Cobre"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-16",
+      "category": "Ciencia",
+      "question": "¿Cuál es el hueso más largo y fuerte del cuerpo humano?",
+      "options": [
+        "Tibia",
+        "Húmero",
+        "Fémur",
+        "Radio"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-17",
+      "category": "Ciencia",
+      "question": "¿Cuál es el símbolo químico del hierro?",
+      "options": [
+        "Ir",
+        "Fr",
+        "Fe",
+        "Hi"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-18",
+      "category": "Ciencia",
+      "question": "¿Qué partículas subatómicas tienen carga eléctrica negativa?",
+      "options": [
+        "Protones",
+        "Fotones",
+        "Neutrones",
+        "Electrones"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-19",
+      "category": "Ciencia",
+      "question": "¿Qué animal marino es un mamífero y no un pez?",
+      "options": [
+        "Ballena azul",
+        "Salmón",
+        "Tiburón blanco",
+        "Atún rojo"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-20",
+      "category": "Ciencia",
+      "question": "¿Cuántos planetas integran actualmente el sistema solar reconocido por la UAI?",
+      "options": [
+        "7",
+        "8",
+        "10",
+        "9"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-21",
+      "category": "Ciencia",
+      "question": "¿Qué unidad se utiliza en el Sistema Internacional para medir la fuerza?",
+      "options": [
+        "Newton",
+        "Julio",
+        "Ohmio",
+        "Vatio"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-22",
+      "category": "Ciencia",
+      "question": "¿Cómo se llama el proceso por el cual el agua líquida pasa a vapor?",
+      "options": [
+        "Sublimación inversa",
+        "Condensación",
+        "Evaporación",
+        "Solidificación"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-23",
+      "category": "Ciencia",
+      "question": "¿Qué molécula contiene la información genética hereditaria de la mayoría de los seres vivos?",
+      "options": [
+        "Glucosa",
+        "ATP",
+        "Insulina",
+        "ADN"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-24",
+      "category": "Ciencia",
+      "question": "¿Qué científico descubrió accidentalmente la penicilina en 1928?",
+      "options": [
+        "Edward Jenner",
+        "Alexander Fleming",
+        "Robert Koch",
+        "Jonas Salk"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-25",
+      "category": "Ciencia",
+      "question": "¿Cuál es el planeta más cercano al Sol?",
+      "options": [
+        "Venus",
+        "Tierra",
+        "Mercurio",
+        "Marte"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-26",
+      "category": "Ciencia",
+      "question": "¿Qué velocidad viaja más rápido en el vacío: la luz o el sonido?",
+      "options": [
+        "Viajan igual",
+        "La luz",
+        "Depende de la gravedad",
+        "El sonido"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-27",
+      "category": "Ciencia",
+      "question": "¿Cuál es la sustancia natural más dura en la escala de Mohs (nivel 10)?",
+      "options": [
+        "Diamante",
+        "Corindón",
+        "Cuarzo",
+        "Topacio"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-28",
+      "category": "Ciencia",
+      "question": "¿Cómo se llama nuestra galaxia?",
+      "options": [
+        "Andrómeda",
+        "Orión",
+        "Sagitario",
+        "Vía Láctea"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-29",
+      "category": "Ciencia",
+      "question": "¿Qué órgano del cuerpo produce principalmente la insulina?",
+      "options": [
+        "Páncreas",
+        "Estómago",
+        "Tiroides",
+        "Bazo"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-30",
+      "category": "Ciencia",
+      "question": "¿Cuál es el símbolo químico del sodio?",
+      "options": [
+        "So",
+        "S",
+        "Na",
+        "Sd"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-31",
+      "category": "Ciencia",
+      "question": "¿Cuántos minutos tarda aproximadamente la luz del Sol en llegar a la Tierra?",
+      "options": [
+        "2 horas",
+        "8 minutos",
+        "1 minuto",
+        "30 minutos"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-32",
+      "category": "Ciencia",
+      "question": "¿Qué tipo de sangre es conocido como \"donante universal\" de glóbulos rojos?",
+      "options": [
+        "A-",
+        "AB+",
+        "B+",
+        "O-"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-33",
+      "category": "Ciencia",
+      "question": "¿Qué pigmento verde permite a las plantas captar energía solar?",
+      "options": [
+        "Melanina",
+        "Clorofila",
+        "Caroteno",
+        "Hemoglobina"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-34",
+      "category": "Ciencia",
+      "question": "¿Qué planeta es famoso por su espectacular sistema de anillos visibles desde pequeños telescopios?",
+      "options": [
+        "Marte",
+        "Venus",
+        "Saturno",
+        "Mercurio"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-35",
+      "category": "Ciencia",
+      "question": "¿Cuál es el sentido humano asociado al órgano de la cóclea en el oído interno?",
+      "options": [
+        "Audición",
+        "Olfato",
+        "Tacto",
+        "Gusto"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-36",
+      "category": "Ciencia",
+      "question": "¿Qué elemento químico forma el diamante y el grafito en distintas estructuras?",
+      "options": [
+        "Boro",
+        "Nitrógeno",
+        "Silicio",
+        "Carbono"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-37",
+      "category": "Ciencia",
+      "question": "¿Cómo se llama la fuerza que mantiene a los planetas orbitando alrededor del Sol?",
+      "options": [
+        "Magnetismo",
+        "Gravedad",
+        "Fuerza nuclear fuerte",
+        "Fricción"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-38",
+      "category": "Ciencia",
+      "question": "¿Cuál es el satélite natural de la Tierra?",
+      "options": [
+        "Fobos",
+        "Titán",
+        "La Luna",
+        "Europa"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-39",
+      "category": "Ciencia",
+      "question": "¿Qué escala mide el grado de acidez o alcalinidad de una solución acuosa?",
+      "options": [
+        "Escala de pH",
+        "Escala Beaufort",
+        "Escala Richter",
+        "Escala Kelvin"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-cie-40",
+      "category": "Ciencia",
+      "question": "¿Qué célula del sistema nervioso transmite señales eléctricas y químicas?",
+      "options": [
+        "Plaqueta",
+        "Eritrocito",
+        "Osteocito",
+        "Neurona"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-1",
+      "category": "Deportes",
+      "question": "¿Cuántos jugadores por equipo hay dentro de la cancha en un partido oficial de fútbol?",
+      "options": [
+        "10",
+        "12",
+        "11",
+        "9"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-2",
+      "category": "Deportes",
+      "question": "¿Qué selección ganó la Copa Mundial de la FIFA Qatar 2022?",
+      "options": [
+        "Argentina",
+        "Brasil",
+        "Francia",
+        "Croacia"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-3",
+      "category": "Deportes",
+      "question": "¿Cuántos jugadores por equipo están en cancha al mismo tiempo en un partido de básquetbol?",
+      "options": [
+        "7",
+        "5",
+        "11",
+        "6"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-4",
+      "category": "Deportes",
+      "question": "¿En qué deporte brilló Michael Jordan con los Chicago Bulls?",
+      "options": [
+        "Hockey sobre hielo",
+        "Béisbol",
+        "Fútbol americano",
+        "Básquetbol"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-5",
+      "category": "Deportes",
+      "question": "¿Cada cuántos años se celebran habitualmente los Juegos Olímpicos de Verano?",
+      "options": [
+        "Cada 3 años",
+        "Cada 2 años",
+        "Cada 5 años",
+        "Cada 4 años"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-6",
+      "category": "Deportes",
+      "question": "¿Cuántos anillos entrelazados forman el símbolo olímpico?",
+      "options": [
+        "6",
+        "5",
+        "4",
+        "7"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-7",
+      "category": "Deportes",
+      "question": "¿En qué superficie se juega el torneo de tenis Roland Garros en París?",
+      "options": [
+        "Madera",
+        "Cancha dura",
+        "Polvo de ladrillo (tierra batida)",
+        "Césped"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-8",
+      "category": "Deportes",
+      "question": "¿Qué atleta jamaicano posee el récord mundial de los 100 metros llanos (9,58s)?",
+      "options": [
+        "Usain Bolt",
+        "Justin Gatlin",
+        "Carl Lewis",
+        "Asafa Powell"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-9",
+      "category": "Deportes",
+      "question": "¿Cuál es el país con más títulos mundiales de fútbol masculino (5 copas)?",
+      "options": [
+        "Italia",
+        "Alemania",
+        "Argentina",
+        "Brasil"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-10",
+      "category": "Deportes",
+      "question": "¿Qué tenista español es apodado \"el Rey de la Tierra Batida\" por sus 14 Roland Garros?",
+      "options": [
+        "Rafael Nadal",
+        "Juan Carlos Ferrero",
+        "David Ferrer",
+        "Carlos Alcaraz"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-11",
+      "category": "Deportes",
+      "question": "¿Cuántos sets necesita ganar un jugador en el cuadro masculino de un Grand Slam de tenis para ganar el partido?",
+      "options": [
+        "5 sets",
+        "2 sets",
+        "3 sets",
+        "4 sets"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-12",
+      "category": "Deportes",
+      "question": "¿Qué nadador estadounidense es el deportista más laureado en la historia olímpica (28 medallas)?",
+      "options": [
+        "Ryan Lochte",
+        "Michael Phelps",
+        "Ian Thorpe",
+        "Caeleb Dressel"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-13",
+      "category": "Deportes",
+      "question": "¿Cuántos puntos vale un tiro libre encestado en el básquetbol?",
+      "options": [
+        "1 punto",
+        "4 puntos",
+        "2 puntos",
+        "3 puntos"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-14",
+      "category": "Deportes",
+      "question": "¿En qué deporte se utiliza el término \"ace\" para un saque que el rival no logra tocar?",
+      "options": [
+        "Esgrima",
+        "Tenis / Pádel / Vóley",
+        "Golf",
+        "Bádminton únicamente"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-15",
+      "category": "Deportes",
+      "question": "¿Qué selección de rugby es conocida mundialmente como los \"All Blacks\"?",
+      "options": [
+        "Australia",
+        "Sudáfrica",
+        "Inglaterra",
+        "Nueva Zelanda"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-16",
+      "category": "Deportes",
+      "question": "¿Cuál es la distancia oficial aproximada de una maratón?",
+      "options": [
+        "50 km",
+        "35 km",
+        "42,195 km",
+        "21,1 km"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-17",
+      "category": "Deportes",
+      "question": "¿Qué equipo de fútbol argentino es conocido como \"El Millonario\"?",
+      "options": [
+        "Independiente",
+        "Racing Club",
+        "River Plate",
+        "Boca Juniors"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-18",
+      "category": "Deportes",
+      "question": "¿Qué equipo de fútbol argentino es conocido como \"El Xeneize\"?",
+      "options": [
+        "Estudiantes",
+        "San Lorenzo",
+        "Huracán",
+        "Boca Juniors"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-19",
+      "category": "Deportes",
+      "question": "¿Qué piloto británico empató a Michael Schumacher con 7 campeonatos mundiales de Fórmula 1?",
+      "options": [
+        "Lewis Hamilton",
+        "Lando Norris",
+        "Jenson Button",
+        "George Russell"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-20",
+      "category": "Deportes",
+      "question": "¿En qué deporte se entrega la famosa \"Camiseta Amarilla\" (Maillot Jaune) al líder de la carrera?",
+      "options": [
+        "Vuelta a España",
+        "Tour de Francia",
+        "Rally Dakar",
+        "Giro de Italia"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-21",
+      "category": "Deportes",
+      "question": "¿Cuántos jugadores por equipo hay en la cancha en un partido de vóley tradicional (indoor)?",
+      "options": [
+        "5",
+        "7",
+        "6",
+        "4"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-22",
+      "category": "Deportes",
+      "question": "¿Qué selección europea ganó la Copa Mundial de Fútbol Rusia 2018?",
+      "options": [
+        "Bélgica",
+        "Croacia",
+        "Inglaterra",
+        "Francia"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-23",
+      "category": "Deportes",
+      "question": "¿Qué deporte practican Las Leonas, selección argentina múltiple medallista olímpica?",
+      "options": [
+        "Hockey sobre césped",
+        "Vóleibol",
+        "Handball",
+        "Fútbol femenino"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-24",
+      "category": "Deportes",
+      "question": "¿Cómo se llama el torneo más antiguo del tenis mundial, jugado sobre césped en Londres?",
+      "options": [
+        "US Open",
+        "Wimbledon",
+        "Australian Open",
+        "Copa Davis"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-25",
+      "category": "Deportes",
+      "question": "¿Cuánto dura cada tiempo reglamentario de un partido profesional de fútbol (sin descuento)?",
+      "options": [
+        "45 minutos",
+        "60 minutos",
+        "40 minutos",
+        "50 minutos"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-26",
+      "category": "Deportes",
+      "question": "¿Qué jugador de fútbol tiene el récord de haber ganado 8 Balones de Oro?",
+      "options": [
+        "Johan Cruyff",
+        "Michel Platini",
+        "Lionel Messi",
+        "Cristiano Ronaldo"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-27",
+      "category": "Deportes",
+      "question": "¿En qué país nacieron los Juegos Olímpicos de la Antigüedad?",
+      "options": [
+        "Francia",
+        "Grecia",
+        "Egipto",
+        "Italia"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-28",
+      "category": "Deportes",
+      "question": "¿Qué pieza del ajedrez puede moverse únicamente en diagonal?",
+      "options": [
+        "El caballo",
+        "El peón",
+        "La torre",
+        "El alfil"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-29",
+      "category": "Deportes",
+      "question": "¿Qué famoso exboxeador estadounidense decía \"Flota como una mariposa, pica como una abeja\"?",
+      "options": [
+        "Mike Tyson",
+        "George Foreman",
+        "Muhammad Ali",
+        "Sugar Ray Leonard"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-30",
+      "category": "Deportes",
+      "question": "¿Cuál es el club europeo con más títulos de la UEFA Champions League?",
+      "options": [
+        "Real Madrid",
+        "AC Milan",
+        "FC Barcelona",
+        "Liverpool"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-31",
+      "category": "Deportes",
+      "question": "¿Qué país organizó la Copa Mundial de Fútbol de 2014?",
+      "options": [
+        "Sudáfrica",
+        "Brasil",
+        "Rusia",
+        "Alemania"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-32",
+      "category": "Deportes",
+      "question": "¿En qué deporte se anota un \"home run\" al sacar la pelota del parque en juego válido?",
+      "options": [
+        "Cricket",
+        "Polo",
+        "Golf",
+        "Béisbol"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-33",
+      "category": "Deportes",
+      "question": "¿Cuántos puntos suma un \"try\" (ensayo) en el rugby union?",
+      "options": [
+        "7 puntos",
+        "6 puntos",
+        "3 puntos",
+        "5 puntos"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-34",
+      "category": "Deportes",
+      "question": "¿Qué basquetbolista argentino ganó cuatro anillos de la NBA con los San Antonio Spurs?",
+      "options": [
+        "Andrés Nocioni",
+        "Manu Ginóbili",
+        "Luis Scola",
+        "Facundo Campazzo"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-35",
+      "category": "Deportes",
+      "question": "¿Qué arte marcial olímpico de origen japonés se basa en lanzamientos y derribos usando cinturones de grados?",
+      "options": [
+        "Judo",
+        "Remo",
+        "Esgrima",
+        "Boxeo olímpico"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-36",
+      "category": "Deportes",
+      "question": "¿Cuál es la ciudad sede de los Juegos Olímpicos de Verano de 2024?",
+      "options": [
+        "Londres",
+        "Los Ángeles",
+        "París",
+        "Tokio"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-37",
+      "category": "Deportes",
+      "question": "¿Cuántos hoyos componen un recorrido estándar completo de un campo de golf?",
+      "options": [
+        "12",
+        "24",
+        "9",
+        "18"
+      ],
+      "correctIndex": 3,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-38",
+      "category": "Deportes",
+      "question": "¿Qué número usó históricamente Diego Armando Maradona en la selección argentina?",
+      "options": [
+        "7",
+        "10",
+        "11",
+        "9"
+      ],
+      "correctIndex": 1,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-39",
+      "category": "Deportes",
+      "question": "¿Qué gimnasta estadounidense es considerada una de las más condecoradas de la historia olímpica?",
+      "options": [
+        "Simone Biles",
+        "Aly Raisman",
+        "Gabrielle Douglas",
+        "Nadia Comaneci"
+      ],
+      "correctIndex": 0,
+      "points": 100
+    },
+    {
+      "id": "dq-dep-40",
+      "category": "Deportes",
+      "question": "¿Qué país ganó la primera Copa Mundial de Fútbol en 1930?",
+      "options": [
+        "Brasil",
+        "Italia",
+        "Uruguay",
+        "Argentina"
+      ],
+      "correctIndex": 2,
+      "points": 100
+    }
+  ],
+  "preguntadosDuel": {
+    "phase": "IDLE",
+    "roundId": 0,
+    "matchNumber": 0,
+    "questionNumber": 0,
+    "totalQuestions": 15,
+    "usedQuestionIds": [],
+    "matchScores": {},
+    "currentQuestionId": null,
+    "startedAt": null,
+    "wrongAttempts": {},
+    "winner": null
+  },
+  "icebreakerMissions": [
+    {
+      "id": "m1",
+      "title": "Dúo de Canciones",
+      "description": "Encuentra a alguien que comparta tu banda o canción favorita para bailar esta noche.",
+      "points": 45
+    },
+    {
+      "id": "m2",
+      "title": "Mismo Signo o Mes",
+      "description": "Descubre qué invitado cumple años en tu mismo mes o estación del año.",
+      "points": 45
+    },
+    {
+      "id": "m3",
+      "title": "Anécdota con Noelia",
+      "description": "Pídele a alguien que no conocías que te cuente un recuerdo divertido junto a Noelia.",
+      "points": 50
+    }
+  ],
+  "icebreakerCompletions": [],
+  "wishes": [],
+  "photos": [],
+  "horseRace": {
+    "phase": "FINISHED",
+    "raceId": 1,
+    "targetTaps": 35,
+    "startedAt": 1796452156021,
+    "entries": [
+      {
+        "guestId": "g-1796452154423-bwit",
+        "guestName": "Admin Noelia",
+        "horseName": "Relámpago",
+        "lane": 1,
+        "avatarColor": "rose",
+        "taps": 35,
+        "progressPct": 100,
+        "finishedAt": 1796452159002
+      }
+    ],
+    "winner": {
+      "guestId": "g-1796452154423-bwit",
+      "guestName": "Admin Noelia",
+      "horseName": "Relámpago",
+      "durationMs": 2981,
+      "pointsEarned": 120
+    }
+  },
+  "rouletteHistory": [
+    {
+      "id": "rlt-1796452160769-ogn",
+      "guestId": "g-1796452154423-bwit",
+      "guestName": "Admin Noelia",
+      "chosenNumbers": [
+        7
+      ],
+      "winningNumber": 7,
+      "bet": 10,
+      "won": true,
+      "pointsDelta": 360,
+      "createdAt": 1796452160769
+    },
+    {
+      "id": "rlt-1796451509047-yzz",
+      "guestId": "g-1796309741328-4j3v",
+      "guestName": "Santiago",
+      "chosenNumbers": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "winningNumber": 17,
+      "bet": 100,
+      "won": false,
+      "pointsDelta": -100,
+      "createdAt": 1796451509047
+    },
+    {
+      "id": "rlt-1796451498110-7vq",
+      "guestId": "g-1796309741328-4j3v",
+      "guestName": "Santiago",
+      "chosenNumbers": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "winningNumber": 35,
+      "bet": 10,
+      "won": false,
+      "pointsDelta": -10,
+      "createdAt": 1796451498110
+    },
+    {
+      "id": "rlt-1796451480585-ob1",
+      "guestId": "g-1796309741328-4j3v",
+      "guestName": "Santiago",
+      "chosenNumbers": [
+        7,
+        16,
+        10,
+        0,
+        15
+      ],
+      "winningNumber": 23,
+      "bet": 10,
+      "won": false,
+      "pointsDelta": -10,
+      "createdAt": 1796451480585
+    }
+  ]
+}

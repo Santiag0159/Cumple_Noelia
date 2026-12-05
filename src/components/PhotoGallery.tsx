@@ -114,14 +114,14 @@ export const PhotoGallery: React.FC<PhotoGalleryProps> = ({
   };
 
   return (
-    <div className="space-y-8">
+    <div className="space-y-6 sm:space-y-8">
       {/* Header + Filter Switcher */}
-      <div className="flex flex-wrap items-end justify-between gap-4 border-b border-stone-200 dark:border-zinc-800 pb-5">
+      <div className="flex flex-wrap items-end justify-between gap-3 border-b border-stone-200 dark:border-zinc-800 pb-4 sm:pb-5">
         <div>
-          <h2 className="font-display text-3xl font-semibold text-zinc-900 dark:text-zinc-100 sm:text-4xl">
+          <h2 className="font-display text-2xl font-semibold text-zinc-900 dark:text-zinc-100 sm:text-4xl">
             Galería en Vivo y Concurso
           </h2>
-          <p className="mt-2 max-w-2xl text-base text-zinc-600 dark:text-zinc-400">
+          <p className="mt-1.5 max-w-2xl text-sm text-zinc-600 dark:text-zinc-400 sm:text-base">
             Sube fotos desde tu cámara en tiempo real y vota por la mejor toma de la fiesta. Cada voto suma +15 puntos al autor.
           </p>
         </div>
@@ -153,10 +153,10 @@ export const PhotoGallery: React.FC<PhotoGalleryProps> = ({
       </div>
 
       {/* Upload Form + Top 3 Contest Leaders */}
-      <div className="grid gap-6 lg:grid-cols-12 items-stretch">
+      <div className="grid gap-5 sm:gap-6 lg:grid-cols-12 items-stretch">
         <form
           onSubmit={handleSubmit}
-          className="lg:col-span-5 rounded-2xl border border-stone-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-6 flex flex-col justify-between gap-4"
+          className="lg:col-span-5 rounded-2xl border border-stone-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-4 sm:p-6 flex flex-col justify-between gap-4"
         >
           <div className="space-y-4">
             <div className="flex items-center justify-between">
@@ -271,7 +271,7 @@ export const PhotoGallery: React.FC<PhotoGalleryProps> = ({
         </form>
 
         {/* Top 3 Best Photo Contest Leaders */}
-        <div className="lg:col-span-7 rounded-2xl border border-stone-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-6 flex flex-col justify-between">
+        <div className="lg:col-span-7 rounded-2xl border border-stone-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-4 sm:p-6 flex flex-col justify-between">
           <div>
             <div className="flex items-center justify-between gap-2">
               <div className="flex items-center gap-2 text-zinc-900 dark:text-zinc-100">
@@ -357,7 +357,7 @@ export const PhotoGallery: React.FC<PhotoGalleryProps> = ({
 
       {/* Dynamic Photo Grid */}
       {displayedPhotos.length === 0 ? (
-        <div className="rounded-2xl border border-stone-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-12 text-center">
+        <div className="rounded-2xl border border-stone-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-8 sm:p-12 text-center">
           <ImagePlus className="mx-auto h-8 w-8 text-zinc-400 dark:text-zinc-500" />
           <p className="mt-3 text-base font-medium text-zinc-800 dark:text-zinc-200">
             Aún no hay fotos en la galería
@@ -392,7 +392,7 @@ export const PhotoGallery: React.FC<PhotoGalleryProps> = ({
                   </button>
                 </div>
 
-                <div className="flex flex-1 flex-col justify-between p-5 gap-4">
+                <div className="flex flex-1 flex-col justify-between p-4 sm:p-5 gap-3 sm:gap-4">
                   <div>
                     <div className="flex items-center gap-2 text-xs text-zinc-500 dark:text-zinc-400">
                       <span className="font-semibold text-zinc-800 dark:text-zinc-200">

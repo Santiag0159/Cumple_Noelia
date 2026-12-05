@@ -1,5 +1,14 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import type { AdminStatus, AvatarPaletteKey, PartyState, WsServerEvent } from '../types/party.ts';
+import type {
+  AdminStatus,
+  AnimalGameMode,
+  AvatarPaletteKey,
+  DuelCategoryKey,
+  GenderKey,
+  PartyState,
+  PrivateMessage,
+  WsServerEvent,
+} from '../types/party.ts';
 
 const GUEST_STORAGE_KEY = 'fiesta_guest_id_v1';
 
@@ -51,10 +60,10 @@ export function usePartySync() {
 
   const pushToast = useCallback((message: string) => {
     const id = Date.now() + Math.floor(Math.random() * 1000);
-    setToasts((prev) => [...prev.slice(-2), { id, message }]);
+    setToasts((prev) => [...prev.slice(-1), { id, message }]);
     setTimeout(() => {
       setToasts((prev) => prev.filter((t) => t.id !== id));
-    }, 4200);
+    }, 2600);
   }, []);
 
   const fetchState = useCallback(async () => {
@@ -233,7 +242,7 @@ export function usePartySync() {
   const joinParty = useCallback(
     async (payload: {
       name: string;
-      relation: string;
+      gender: GenderKey;
       avatarColor: AvatarPaletteKey;
       funFact?: string;
     }) => {
@@ -264,25 +273,22 @@ export function usePartySync() {
     [adminRequest],
   );
 
-  const startTrivia = useCallback(async () => {
-    const res = await apiPost<{ state: PartyState }>('/api/trivia/start', {});
+  // --- Same-Gender 10s STOP Quiz ---
+
+  const startGenderQuiz = useCallback(async (gender: GenderKey) => {
+    const res = await apiPost<{ state: PartyState }>('/api/quiz/start', { gender });
     setPartyState(res.state);
   }, []);
 
-  const nextTrivia = useCallback(async () => {
-    const res = await apiPost<{ state: PartyState }>('/api/trivia/next', {});
+  const nextGenderQuiz = useCallback(async (gender: GenderKey) => {
+    const res = await apiPost<{ state: PartyState }>('/api/quiz/next', { gender });
     setPartyState(res.state);
   }, []);
 
-  const revealTrivia = useCallback(async () => {
-    const res = await apiPost<{ state: PartyState }>('/api/trivia/reveal', {});
-    setPartyState(res.state);
-  }, []);
-
-  const answerTrivia = useCallback(
+  const selectQuizOption = useCallback(
     async (optionIndex: number) => {
-      if (!guestId) throw new Error('Únete primero con tu nombre para responder.');
-      const res = await apiPost<{ state: PartyState }>('/api/trivia/answer', {
+      if (!guestId) throw new Error('Únete primero con tu nombre y género.');
+      const res = await apiPost<{ state: PartyState }>('/api/quiz/select', {
         guestId,
         optionIndex,
       });
@@ -291,8 +297,22 @@ export function usePartySync() {
     [guestId],
   );
 
+  const skipQuizQuestion = useCallback(async () => {
+    if (!guestId) throw new Error('Únete primero con tu nombre y género.');
+    const res = await apiPost<{ state: PartyState }>('/api/quiz/skip', { guestId });
+    setPartyState(res.state);
+  }, [guestId]);
+
+  const stopGenderQuiz = useCallback(async () => {
+    if (!guestId) throw new Error('Únete primero con tu nombre y género.');
+    const res = await apiPost<{ state: PartyState }>('/api/quiz/stop', { guestId });
+    setPartyState(res.state);
+    return res;
+  }, [guestId]);
+
   const addTriviaQuestion = useCallback(
     async (payload: {
+      targetGender: GenderKey;
       category: string;
       question: string;
       options: [string, string, string, string];
@@ -318,22 +338,48 @@ export function usePartySync() {
     [adminRequest],
   );
 
-  const spinWheel = useCallback(async () => {
-    const res = await apiPost<{ state: PartyState }>('/api/wheel/spin', {
+  // --- Animal Guess Game ---
+
+  const startAnimalRound = useCallback(
+    async (mode: AnimalGameMode) => {
+      const res = await apiPost<{ state: PartyState }>('/api/animals/start', {
+        guestId: guestId || undefined,
+        mode,
+      });
+      setPartyState(res.state);
+    },
+    [guestId],
+  );
+
+  const recordAnimalQuestion = useCallback(async (answer: 'yes' | 'no') => {
+    const res = await apiPost<{ state: PartyState }>('/api/animals/question', { answer });
+    setPartyState(res.state);
+  }, []);
+
+  const claimAnimalWin = useCallback(async () => {
+    const res = await apiPost<{ state: PartyState; pointsEarned: number }>('/api/animals/win', {
       guestId: guestId || undefined,
     });
     setPartyState(res.state);
+    return res.pointsEarned;
   }, [guestId]);
 
-  const completeWheelChallenge = useCallback(async () => {
-    if (!guestId) throw new Error('Únete primero con tu nombre para sumar puntos.');
-    const res = await apiPost<{ state: PartyState }>('/api/wheel/complete', { guestId });
+  const claimAnimalFail = useCallback(async () => {
+    const res = await apiPost<{ state: PartyState; pointsDelta: number }>('/api/animals/fail', {
+      guestId: guestId || undefined,
+    });
     setPartyState(res.state);
+    return res.pointsDelta;
   }, [guestId]);
 
-  const addWheelChallenge = useCallback(
-    async (payload: { title: string; category: string; prompt: string; points: number }) => {
-      const res = await adminRequest<{ state: PartyState }>('/api/wheel/add-challenge', {
+  const skipAnimalCard = useCallback(async () => {
+    const res = await apiPost<{ state: PartyState }>('/api/animals/skip', {});
+    setPartyState(res.state);
+  }, []);
+
+  const addAnimalCard = useCallback(
+    async (payload: { name: string; emoji: string; hint: string }) => {
+      const res = await adminRequest<{ state: PartyState }>('/api/animals/add-card', {
         method: 'POST',
         body: JSON.stringify(payload),
       });
@@ -342,16 +388,75 @@ export function usePartySync() {
     [adminRequest],
   );
 
-  const deleteWheelChallenge = useCallback(
-    async (challengeId: string) => {
-      const res = await adminRequest<{ state: PartyState }>(
-        `/api/wheel/challenges/${challengeId}`,
-        { method: 'DELETE' },
-      );
+  const deleteAnimalCard = useCallback(
+    async (cardId: string) => {
+      const res = await adminRequest<{ state: PartyState }>(`/api/animals/cards/${cardId}`, {
+        method: 'DELETE',
+      });
       setPartyState(res.state);
     },
     [adminRequest],
   );
+
+  // --- Preguntados Live 15-Flash Duel (Always Random) ---
+
+  const startPreguntadosDuel = useCallback(async (mode?: 'next' | 'new_match') => {
+    const res = await apiPost<{ state: PartyState }>('/api/duel/start', {
+      mode: mode || 'next',
+    });
+    setPartyState(res.state);
+  }, []);
+
+  const answerPreguntadosDuel = useCallback(
+    async (optionIndex: number) => {
+      if (!guestId) throw new Error('Únete primero con tu nombre para competir.');
+      const res = await apiPost<{ state: PartyState; correct: boolean; pointsEarned?: number; penalty?: number }>(
+        '/api/duel/answer',
+        { guestId, optionIndex },
+      );
+      setPartyState(res.state);
+      return res;
+    },
+    [guestId],
+  );
+
+  const revealPreguntadosDuel = useCallback(async () => {
+    const res = await apiPost<{ state: PartyState }>('/api/duel/reveal', {});
+    setPartyState(res.state);
+  }, []);
+
+  const finishPreguntadosMatch = useCallback(async () => {
+    const res = await apiPost<{ state: PartyState }>('/api/duel/finish-match', {});
+    setPartyState(res.state);
+  }, []);
+
+  const addDuelQuestion = useCallback(
+    async (payload: {
+      category: DuelCategoryKey;
+      question: string;
+      options: [string, string, string, string];
+      correctIndex: number;
+    }) => {
+      const res = await adminRequest<{ state: PartyState }>('/api/duel/add-question', {
+        method: 'POST',
+        body: JSON.stringify(payload),
+      });
+      setPartyState(res.state);
+    },
+    [adminRequest],
+  );
+
+  const deleteDuelQuestion = useCallback(
+    async (questionId: string) => {
+      const res = await adminRequest<{ state: PartyState }>(`/api/duel/questions/${questionId}`, {
+        method: 'DELETE',
+      });
+      setPartyState(res.state);
+    },
+    [adminRequest],
+  );
+
+  // --- Icebreaker Missions ---
 
   const addIcebreakerMission = useCallback(
     async (payload: { title: string; description: string; points: number }) => {
@@ -405,19 +510,7 @@ export function usePartySync() {
     [guestId],
   );
 
-  const startDuel = useCallback(async () => {
-    const res = await apiPost<{ state: PartyState }>('/api/duel/start', {});
-    setPartyState(res.state);
-  }, []);
-
-  const tapDuel = useCallback(async () => {
-    if (!guestId) throw new Error('Únete primero con tu nombre para competir.');
-    const res = await apiPost<{ state: PartyState; reactionMs?: number }>('/api/duel/tap', {
-      guestId,
-    });
-    setPartyState(res.state);
-    return res;
-  }, [guestId]);
+  // --- Wishes & Photos ---
 
   const submitWish = useCallback(
     async (payload: { authorName: string; relation: string; message: string }) => {
@@ -463,6 +556,79 @@ export function usePartySync() {
     [guestId],
   );
 
+  // --- Confidential Admin-Only Affection Messages ---
+
+  const submitPrivateMessage = useCallback(
+    async (payload: { senderName: string; message: string }) => {
+      return apiPost<{ ok: boolean; id: string }>('/api/private-messages', payload);
+    },
+    [],
+  );
+
+  const fetchPrivateMessages = useCallback(async () => {
+    const res = await adminRequest<{ messages: PrivateMessage[] }>('/api/private-messages');
+    return res.messages;
+  }, [adminRequest]);
+
+  const deletePrivateMessage = useCallback(
+    async (id: string) => {
+      const res = await adminRequest<{ messages: PrivateMessage[] }>(`/api/private-messages/${id}`, {
+        method: 'DELETE',
+      });
+      return res.messages;
+    },
+    [adminRequest],
+  );
+
+  // --- Timba: Carreras de Caballos & Ruleta ---
+
+  const joinHorseRace = useCallback(async () => {
+    if (!guestId) throw new Error('Únete primero con tu nombre.');
+    const res = await apiPost<{ state: PartyState }>('/api/timba/race/join', { guestId });
+    setPartyState(res.state);
+  }, [guestId]);
+
+  const startHorseRace = useCallback(async () => {
+    const res = await apiPost<{ state: PartyState }>('/api/timba/race/start', {});
+    setPartyState(res.state);
+  }, []);
+
+  const tapHorseRace = useCallback(
+    async (taps = 1) => {
+      if (!guestId) throw new Error('Únete primero con tu nombre.');
+      const res = await apiPost<{ state: PartyState }>('/api/timba/race/tap', { guestId, taps });
+      setPartyState(res.state);
+    },
+    [guestId],
+  );
+
+  const resetHorseRace = useCallback(async () => {
+    const res = await apiPost<{ state: PartyState }>('/api/timba/race/reset', {});
+    setPartyState(res.state);
+  }, []);
+
+  const spinRoulette = useCallback(
+    async (payload: { chosenNumbers: number[]; bet: number; adminFavorChosen?: boolean }) => {
+      if (!guestId) throw new Error('Únete primero con tu nombre.');
+      const token = adminTokenRef.current;
+      return apiPost<{
+        winningNumber: number;
+        won: boolean;
+        pointsDelta: number;
+        state: PartyState;
+      }>(
+        '/api/timba/roulette/spin',
+        { guestId, ...payload },
+        token ? { Authorization: `Bearer ${token}` } : undefined,
+      );
+    },
+    [guestId],
+  );
+
+  const applySyncedState = useCallback((nextState: PartyState) => {
+    setPartyState(nextState);
+  }, []);
+
   return {
     partyState,
     loading,
@@ -479,26 +645,43 @@ export function usePartySync() {
     exportBackup,
     joinParty,
     updateConfig,
-    startTrivia,
-    nextTrivia,
-    revealTrivia,
-    answerTrivia,
+    startGenderQuiz,
+    nextGenderQuiz,
+    selectQuizOption,
+    skipQuizQuestion,
+    stopGenderQuiz,
     addTriviaQuestion,
     deleteTriviaQuestion,
-    spinWheel,
-    completeWheelChallenge,
-    addWheelChallenge,
-    deleteWheelChallenge,
+    startAnimalRound,
+    recordAnimalQuestion,
+    claimAnimalWin,
+    claimAnimalFail,
+    skipAnimalCard,
+    addAnimalCard,
+    deleteAnimalCard,
+    startPreguntadosDuel,
+    answerPreguntadosDuel,
+    revealPreguntadosDuel,
+    finishPreguntadosMatch,
+    addDuelQuestion,
+    deleteDuelQuestion,
     completeIcebreaker,
     addIcebreakerMission,
     updateIcebreakerMission,
     deleteIcebreakerMission,
     resetPartyToZero,
-    startDuel,
-    tapDuel,
     submitWish,
     toggleWishHeart,
     uploadPhoto,
     togglePhotoVote,
+    submitPrivateMessage,
+    fetchPrivateMessages,
+    deletePrivateMessage,
+    joinHorseRace,
+    startHorseRace,
+    tapHorseRace,
+    resetHorseRace,
+    spinRoulette,
+    applySyncedState,
   };
 }
